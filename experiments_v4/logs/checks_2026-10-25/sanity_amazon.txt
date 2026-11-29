@@ -1,0 +1,77 @@
+[ok    ] no training interaction lies after the cutoff
+         why: the models must never see the future they are tested on
+         rows after the cutoff: Video_Games 0, Toys_and_Games 0, Movies_and_TV 0
+[ok    ] no cohort user's target is in their own history
+         why: a target the model has already seen in the query would be a repeat, not a prediction
+         users affected: Video_Games 0, Toys_and_Games 0, Movies_and_TV 0
+[ok    ] every target is a product of the catalogue
+         why: a product no model knows cannot be ranked fairly
+         targets outside the catalogue: Video_Games 0, Toys_and_Games 0, Movies_and_TV 0
+[ok    ] the cohort is 1,000 users per stratum (low_history, middle, warm), recounted from the training data
+         why: H5 compares the strata; a user in the wrong stratum would be compared with the wrong users
+         Video_Games ok, Toys_and_Games ok, Movies_and_TV ok
+[ok    ] the validation users are 150 per stratum and none of them is in the cohort
+         why: the stopping signal must come from users who are neither evaluated nor trained on
+         Video_Games ok, Toys_and_Games ok, Movies_and_TV ok
+[ok    ] the training data is a 5-core: every user and every product has at least 5 interactions, and every (user, product) pair occurs once
+         why: the filter decides who forms the network and which products form the catalogue
+         Video_Games ok, Toys_and_Games ok, Movies_and_TV ok
+[ok    ] growth paths are nested
+         why: a larger network must contain the smaller one, so that the only change is the added users
+         Video_Games ok, Toys_and_Games ok, Movies_and_TV ok
+[ok    ] no cohort or validation user is ever in a network
+         why: the three fixed groups never mix: the cohort is evaluated, the validation users stop the training, only the network grows
+         Video_Games ok, Toys_and_Games ok, Movies_and_TV ok
+[ok    ] a training set holds the network users' interactions and nothing else (rule B)
+         why: the cohort's history is the query, never training data; what a model learns, it learns from others
+         Video_Games ok, Toys_and_Games ok, Movies_and_TV ok
+[ok    ] the same draw gives the same network every time
+         why: every model of a cell must see the same training set
+         Video_Games ok, Toys_and_Games ok, Movies_and_TV ok
+[ok    ] own history and other future purchases are left out when ranking
+         why: a model must not be rewarded for recommending what the user already has, nor punished for ranking a real later purchase above the target
+         checked against Video_Games bert4rec/n_users-15863__draw-101.csv.gz, Toys_and_Games bert4rec/n_users-15863__draw-101.csv.gz, Movies_and_TV bert4rec/n_users-15863__draw-101.csv.gz
+[ok    ] E2 cells hold exactly the volume, with exactly the depth per user
+         why: the compositions may differ only in how the same amount of data is split
+[ok    ] E2 users come from the pool, and narrow compositions are part of broad ones
+         why: the kind of user stays the same across compositions
+[ok    ] E2c holds the volume of E2a from users with exactly 5 interactions, their whole history
+         why: the newcomer arm must hold the same amount of data as the regulars it is compared with
+         13,300 interactions from 2,660 users
+[ok    ] E4 windows give the same volume at the same breadth (9,000 users × 3), all from inside the window
+         why: the windows may differ only in the age of their data, not in volume or composition
+         volume 27,000
+[ok    ] E4 window users come from the window's pool, which holds enough users in every window
+         why: a user with fewer interactions in the window than the depth cannot give that many
+         pool sizes [9200, 16242, 20443]
+[ok    ] E4b cells hold every network interaction from the deletion date on, and nothing older
+         why: E4b measures what deleting old data costs; a stray older row or a missing newer one would blur that
+         sizes [66418, 177749, 320400]
+[ok    ] an E7 cell is the E1 cell plus the bridge users' foreign histories, foreign products namespaced and outside the catalogue
+         why: the foreign rows must add to the base, never replace or leak into what is ranked
+         2,519 bridge users, 38,824 foreign rows
+[ok    ] no cohort or validation user's foreign history is in an E7 cell
+         why: the question is about other users' data; a cohort user's own foreign history would be their own data
+[ok    ] the H6b reference is the E1-style cell closest in volume to base plus foreign
+         why: H6b compares foreign data against own data of the same volume
+         20,469 users, 172,663 rows for 172,660
+[ok    ] E7b foreign volumes are exact multiples of the small base's own volume, from its bridge users and foreign-only users
+         why: the market-entry curve is read against the own volume; a user with another Video Games history would be a third kind
+         base 13,349 rows, multiples [0.25, 1, 4, 16]
+[ok    ] twotower_v2 draws its negatives for a whole batch exactly as the row-by-row reference does
+         why: a faster draw must not change what the model learns: never an owned product, hard negatives from the target's tier, every allowed product equally likely, and the in-batch mask identical
+         mask identical, 4092 masked pairs; largest relative deviation of a product from uniform 0.036
+[ok    ] random stays at AUC 0.5 at every network size
+         why: if a model that knows nothing gained from the network, the evaluation itself would be biased
+         Video_Games 110 cells, mean AUC 0.487 to 0.514, Toys_and_Games 33 cells, mean AUC 0.488 to 0.507, Movies_and_TV 33 cells, mean AUC 0.488 to 0.511
+[ok    ] tfidf_content gives the same ranks at every network size
+         why: it never looks at other users, so a growing network must not change it
+[ok    ] every stored E1 and E6 cell has all 3,000 cohort users
+         why: a cell with missing users would bias the mean
+         stored so far: Video_Games 990 cells, Toys_and_Games 264 cells, Movies_and_TV 264 cells
+[ok    ] no trained model ran past its step budget
+         why: the budget is the same at every network size, so no cell trains longer because it is larger
+         cells that reached the ceiling: bert4rec 0 of 176, twotower_v2 0 of 176, xgboost_strict 0 of 176
+
+26 of 26 checks passed
+exit 0

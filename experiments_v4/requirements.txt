@@ -1,0 +1,15 @@
+# The environment of the experiments (Python 3.12).
+# Local: ~/venvs/dne_v3, Jupyter kernel "dne_v3".
+# Every run writes its own versions into results/RUNLOG.csv.
+pandas==3.0.5
+numpy==2.1.2
+pyarrow==26.0.0
+scipy==1.18.1
+scikit-learn==1.9.1
+xgboost==3.4.1
+torch==2.14.1          # for twotower_v2 and bert4rec; on the GPU pod use the CUDA build
+matplotlib==3.11.2
+jupyter==1.1.1
+nbconvert==7.17.1
+nbformat==5.11.1
+ipykernel==7.4.0

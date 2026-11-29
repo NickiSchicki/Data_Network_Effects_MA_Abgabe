@@ -1,0 +1,3 @@
+[NbConvertApp] Converting notebook notebooks/amazon/03_run_E4.ipynb to notebook
+[IPKernelApp] WARNING | Kernel is running over TCP without encryption. All communication (including code and outputs) is sent in plain text and is susceptible to eavesdropping. Use IPC transport or launch with kernel manager-provisioned CurveZMQ keys to enable transport encryption.
+[NbConvertApp] Writing 283155 bytes to executed/amazon_03_run_E4_bert4rec.ipynb

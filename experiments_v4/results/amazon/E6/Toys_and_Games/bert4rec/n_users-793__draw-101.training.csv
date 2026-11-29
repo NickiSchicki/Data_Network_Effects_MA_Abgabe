@@ -1,0 +1,2 @@
+steps,best_step,budget,stopped_early,best_validation_loss,validation_positions,seconds
+1000,800,7750,True,8.70038,208,18.3

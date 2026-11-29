@@ -1,0 +1,53 @@
+[ok    ] the tokenizer turns every text into bytes and back without loss
+         why: the tokenizer is fixed (257 tokens, nothing fitted); any loss would change what the models read
+         2,000 random documents
+[ok    ] byte 0 never occurs in the text
+         why: the n-gram model counts the separator as byte 0, so it must be free
+[ok    ] cohort, validation authors and network share no author
+         why: a cohort author in the network would be counted twice; a validation author in training would make the stopping criterion depend on the training set
+[ok    ] a growth path is an ordering of exactly the network
+         why: every network author can join, and nobody else
+[ok    ] the E2 pools and the E4 window authors are network authors
+         why: E2 and E4 change the network only, never the cohort
+[ok    ] the network texts are exactly the network authors' documents from before the cutoff
+         why: the models must never see the future they are scored on
+         206,507,041 bytes
+[ok    ] no text written after the cutoff is in the largest training stream
+         why: a direct test of the line above: 80-byte pieces of cohort authors' future documents are searched in the bytes of the largest E1 training set; a piece may only be there if a network author wrote the same words before the cutoff (a quotation, for example)
+         173 pieces searched, 0 found, 0 of them written by the network
+[ok    ] no cohort author's own past text is in the largest training stream (rule B)
+         why: the cohort's history is never training data; what a model learns, it learns from the network
+         91 pieces searched, 0 found, 0 of them written by the network
+[ok    ] no author contributes more than 65,000 bytes to an E1 training set
+         why: the cap keeps a few very active authors from deciding how much text a network holds
+         largest E1 stream 101,319,550 bytes = the network's capped text
+[ok    ] every E2 composition holds exactly its volume of network bytes
+         why: E2 compares splits of the same amount of text; different amounts would mix H2 with H1
+         12 cells of draws 101 and 102
+[ok    ] E2c holds the volume of E2a from authors with at most 2,500 bytes
+         why: the newcomer arm must hold the same amount of text as the prolific authors it is compared with
+         34,723 light authors in the pool
+[ok    ] every E4 window holds the same volume, and only documents from inside the window
+         why: E4 compares the age of the text; different amounts or stray documents would blur that
+[ok    ] E4b keeps every network document from the deletion date on, and nothing older
+         why: E4b measures what deleting old text costs; a stray older document or a missing newer one would blur that
+[ok    ] an untrained transformer scores within 0.1 of ln 257 = 5.549
+         why: the chance level is the floor every learning model must beat. Random starting weights are not exactly uniform: at width 512 the first scores spread by about 0.02 × √512 ≈ 0.45, which costs about 0.1 nats above the uniform guess
+         untrained NLL 5.614 on author 35
+[ok    ] the fast attention computes the same as the attention written out step by step
+         why: the step-by-step version in model.py is the readable reference; the fast one must not differ
+[ok    ] the n-gram probabilities of the 256 possible next bytes sum to 1
+         why: only a proper probability distribution gives a loss comparable to the transformer's
+         sum 1.000000000000
+[ok    ] every stored cell holds every cohort author exactly once
+         why: a missing author would change the average and break the pairing between conditions
+         386 cells
+[ok    ] every stored NLL of a trained model is a number between 0 and the chance level
+         why: a loss above chance or a missing value points to a broken cell
+         range 0.831 to 4.942
+[ok    ] every stored NLL of the untrained model lies within 0.25 of the chance level
+         why: random weights guess near chance: about 0.1 nats above it on average (see above), single authors and draws spread around that (largest gap on 2026-10-15: 0.164)
+         range 5.517 to 5.713
+
+19 of 19 checks passed
+exit 0

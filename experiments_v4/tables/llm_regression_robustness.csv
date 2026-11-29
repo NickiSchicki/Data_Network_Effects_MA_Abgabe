@@ -1,0 +1,4 @@
+platform,check,model,term,estimate,se,note
+llm,cooking,unigram,growth gain G,0.0014331395365946116,0.00013784868171983278,9 sizes x 3 draws
+llm,cooking,ngram,growth gain G,0.7424404468719483,0.0033316461461485296,9 sizes x 3 draws
+llm,cooking,transformer_13m,growth gain G,0.932562324124999,0.0037484381452060917,9 sizes x 3 draws

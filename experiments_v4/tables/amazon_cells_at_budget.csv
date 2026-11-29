@@ -1,0 +1,4 @@
+experiment,domain,model,cell,draw,steps,budget,best validation loss,AUC of this cell,"AUC, other draws of the same cell (mean)",other draws
+E7,Video_Games,bert4rec,n_users-15863__foreign-Toys_and_Games__foreign_share-0.5__volume-150461__draw-103,103,7750,7750,8.697,0.773,0.6498,4
+E7,Video_Games,bert4rec,n_users-15863__foreign-Toys_and_Games__foreign_share-1.0__volume-168434__draw-105,105,7750,7750,8.562,0.7789,0.6457,4
+E7,Video_Games,bert4rec,n_users-72549__reference_for-Movies_and_TV__base-47588__volume-610670__draw-101,101,7750,7750,8.255,0.8349,0.6728,4

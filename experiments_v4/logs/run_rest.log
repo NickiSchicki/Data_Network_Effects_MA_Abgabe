@@ -1,0 +1,9 @@
+10:09 llm_04_run_E4 finished (exit 0)
+10:19 amazon_06_run_E7_twotower finished (exit 0)
+10:38 llm_01_run_E1 finished (exit 0)
+13:55 llm_06_run_E7 finished (exit 0)
+all rest lanes finished: Sat Oct 24 13:55:58 UTC 2026
+/workspace/experiments_v4/results: cells found 4,173 of 4,173 expected
+incomplete: none
+cells outside the grid: none
+stored weights: 182 for 177 trained transformer cells (82 transfer cells scored stored weights)

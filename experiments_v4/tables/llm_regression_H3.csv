@@ -1,0 +1,2 @@
+platform,test,statistic,df,p,models,gains
+llm,"equal growth gains across the learning models (Wald, clustered by user)",1163.651579589012,1,0.0,"ngram, transformer_13m","0.7278, 0.6689"

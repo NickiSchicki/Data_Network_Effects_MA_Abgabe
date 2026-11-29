@@ -1,0 +1,9 @@
+domain,scope,network_users,bridge_users,foreign_interactions,foreign_items,domain_items,per_bridge_user,domain_mean_depth,share_of_network_volume
+Toys_and_Games,network,79314,12551,189587.0,63256.0,121060.0,15.1,8.6,0.2842
+Toys_and_Games,"draw 101, 5 %",3966,611,8802.0,7581.0,121060.0,14.4,8.6,0.0132
+Toys_and_Games,"draw 101, 20 %",15863,2519,38824.0,25244.0,121060.0,15.4,8.6,0.0582
+Toys_and_Games,cohort,3000,681,,,,,,
+Movies_and_TV,network,79314,17088,347705.0,92822.0,186826.0,20.3,11.3,0.5211
+Movies_and_TV,"draw 101, 5 %",3966,860,16335.0,12789.0,186826.0,19.0,11.3,0.0245
+Movies_and_TV,"draw 101, 20 %",15863,3479,69542.0,38109.0,186826.0,20.0,11.3,0.1042
+Movies_and_TV,cohort,3000,800,,,,,,

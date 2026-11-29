@@ -1,0 +1,2 @@
+platform,test,statistic,df,p,models,growth
+llm,"equal growth per doubling of the volume across the learning models (Wald, clustered by user and by cell)",25.7160198162746,1,3.955301143102629e-07,"ngram, transformer_13m","0.08179, 0.07353"

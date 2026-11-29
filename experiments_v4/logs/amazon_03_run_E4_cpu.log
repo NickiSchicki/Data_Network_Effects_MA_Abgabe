@@ -1,0 +1,291 @@
+[NbConvertApp] Converting notebook notebooks/amazon/03_run_E4.ipynb to notebook
+[IPKernelApp] WARNING | Kernel is running over TCP without encryption. All communication (including code and outputs) is sent in plain text and is susceptible to eavesdropping. Use IPC transport or launch with kernel manager-provisioned CurveZMQ keys to enable transport encryption.
+Traceback (most recent call last):
+  File "/usr/local/bin/jupyter-nbconvert", line 6, in <module>
+    sys.exit(main())
+             ^^^^^^
+  File "/usr/local/lib/python3.12/dist-packages/jupyter_core/application.py", line 284, in launch_instance
+    super().launch_instance(argv=argv, **kwargs)
+  File "/usr/local/lib/python3.12/dist-packages/traitlets/config/application.py", line 1080, in launch_instance
+    app.start()
+  File "/usr/local/lib/python3.12/dist-packages/nbconvert/nbconvertapp.py", line 420, in start
+    self.convert_notebooks()
+  File "/usr/local/lib/python3.12/dist-packages/nbconvert/nbconvertapp.py", line 597, in convert_notebooks
+    self.convert_single_notebook(notebook_filename)
+  File "/usr/local/lib/python3.12/dist-packages/nbconvert/nbconvertapp.py", line 563, in convert_single_notebook
+    output, resources = self.export_single_notebook(
+                        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/local/lib/python3.12/dist-packages/nbconvert/nbconvertapp.py", line 487, in export_single_notebook
+    output, resources = self.exporter.from_filename(
+                        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/local/lib/python3.12/dist-packages/nbconvert/exporters/exporter.py", line 201, in from_filename
+    return self.from_file(f, resources=resources, **kw)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/local/lib/python3.12/dist-packages/nbconvert/exporters/exporter.py", line 220, in from_file
+    return self.from_notebook_node(
+           ^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/local/lib/python3.12/dist-packages/nbconvert/exporters/notebook.py", line 36, in from_notebook_node
+    nb_copy, resources = super().from_notebook_node(nb, resources, **kw)
+                         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/local/lib/python3.12/dist-packages/nbconvert/exporters/exporter.py", line 154, in from_notebook_node
+    nb_copy, resources = self._preprocess(nb_copy, resources)
+                         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/local/lib/python3.12/dist-packages/nbconvert/exporters/exporter.py", line 353, in _preprocess
+    nbc, resc = preprocessor(nbc, resc)
+                ^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/local/lib/python3.12/dist-packages/nbconvert/preprocessors/base.py", line 48, in __call__
+    return self.preprocess(nb, resources)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/local/lib/python3.12/dist-packages/nbconvert/preprocessors/execute.py", line 103, in preprocess
+    self.preprocess_cell(cell, resources, index)
+  File "/usr/local/lib/python3.12/dist-packages/nbconvert/preprocessors/execute.py", line 124, in preprocess_cell
+    cell = self.execute_cell(cell, index, store_history=True)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/local/lib/python3.12/dist-packages/jupyter_core/utils/__init__.py", line 165, in wrapped
+    return loop.run_until_complete(inner)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/asyncio/base_events.py", line 687, in run_until_complete
+    return future.result()
+           ^^^^^^^^^^^^^^^
+  File "/usr/local/lib/python3.12/dist-packages/nbclient/client.py", line 1062, in async_execute_cell
+    await self._check_raise_for_error(cell, cell_index, exec_reply)
+  File "/usr/local/lib/python3.12/dist-packages/nbclient/client.py", line 918, in _check_raise_for_error
+    raise CellExecutionError.from_cell_and_msg(cell, exec_reply_content)
+nbclient.exceptions.CellExecutionError: An error occurred while executing the following cell:
+------------------
+run_info = run.start_run()
+computed, existed = 0, 0
+for platform in PLATFORMS:
+    for seed in settings.E4B_SEEDS:
+        for date in settings.E4B_DELETE_BEFORE:
+            condition = {"window": cut_label(date), "volume": len(cuts[date]), "draw": seed}
+            outcome = run.run_cell("E4b", DOMAIN, platform, condition, cuts[date], data, seed=seed)
+            if outcome["status"] == "computed":
+                computed += 1
+            else:
+                existed += 1
+run.log_run("notebooks/amazon/03_run_E4.ipynb", "E4b", computed, existed, run_info)
+
+first = run.cell_path("E4b", DOMAIN, PLATFORMS[0], {"window": cut_label(newest_cut), "volume": len(cuts[newest_cut]), "draw": settings.E4B_SEEDS[0]})
+show(pd.read_csv(first), f"OUT · one stored cell, {first.relative_to(run.RESULTS_DIR.parent)}", rows=3)
+------------------
+
+----- stdout -----
+run starts with commit c447904
+----- stdout -----
+E4b  random          window=since-2020  volume=66,418  draw=101   AUC 0.495   1 s
+----- stdout -----
+E4b  random          window=since-2018  volume=177,749  draw=101   AUC 0.498   1 s
+----- stdout -----
+E4b  random          window=since-2016  volume=320,400  draw=101   AUC 0.495   1 s
+----- stdout -----
+E4b  random          window=since-2020  volume=66,418  draw=102   AUC 0.498   1 s
+----- stdout -----
+E4b  random          window=since-2018  volume=177,749  draw=102   AUC 0.501   1 s
+----- stdout -----
+E4b  random          window=since-2016  volume=320,400  draw=102   AUC 0.500   1 s
+----- stdout -----
+E4b  random          window=since-2020  volume=66,418  draw=103   AUC 0.509   1 s
+----- stdout -----
+E4b  random          window=since-2018  volume=177,749  draw=103   AUC 0.506   1 s
+----- stdout -----
+E4b  random          window=since-2016  volume=320,400  draw=103   AUC 0.503   1 s
+----- stdout -----
+E4b  random          window=since-2020  volume=66,418  draw=104   AUC 0.509   1 s
+----- stdout -----
+E4b  random          window=since-2018  volume=177,749  draw=104   AUC 0.502   1 s
+----- stdout -----
+E4b  random          window=since-2016  volume=320,400  draw=104   AUC 0.507   1 s
+----- stdout -----
+E4b  random          window=since-2020  volume=66,418  draw=105   AUC 0.493   1 s
+----- stdout -----
+E4b  random          window=since-2018  volume=177,749  draw=105   AUC 0.500   1 s
+----- stdout -----
+E4b  random          window=since-2016  volume=320,400  draw=105   AUC 0.502   1 s
+----- stdout -----
+E4b  popularity      window=since-2020  volume=66,418  draw=101   AUC 0.832   1 s
+----- stdout -----
+E4b  popularity      window=since-2018  volume=177,749  draw=101   AUC 0.821   1 s
+----- stdout -----
+E4b  popularity      window=since-2016  volume=320,400  draw=101   AUC 0.788   1 s
+----- stdout -----
+E4b  popularity      window=since-2020  volume=66,418  draw=102   AUC 0.832   1 s
+----- stdout -----
+E4b  popularity      window=since-2018  volume=177,749  draw=102   AUC 0.822   1 s
+----- stdout -----
+E4b  popularity      window=since-2016  volume=320,400  draw=102   AUC 0.788   1 s
+----- stdout -----
+E4b  popularity      window=since-2020  volume=66,418  draw=103   AUC 0.830   1 s
+----- stdout -----
+E4b  popularity      window=since-2018  volume=177,749  draw=103   AUC 0.822   1 s
+----- stdout -----
+E4b  popularity      window=since-2016  volume=320,400  draw=103   AUC 0.788   1 s
+----- stdout -----
+E4b  popularity      window=since-2020  volume=66,418  draw=104   AUC 0.833   1 s
+----- stdout -----
+E4b  popularity      window=since-2018  volume=177,749  draw=104   AUC 0.822   1 s
+----- stdout -----
+E4b  popularity      window=since-2016  volume=320,400  draw=104   AUC 0.788   1 s
+----- stdout -----
+E4b  popularity      window=since-2020  volume=66,418  draw=105   AUC 0.832   1 s
+----- stdout -----
+E4b  popularity      window=since-2018  volume=177,749  draw=105   AUC 0.821   1 s
+----- stdout -----
+E4b  popularity      window=since-2016  volume=320,400  draw=105   AUC 0.787   1 s
+----- stdout -----
+E4b  tfidf_content   window=since-2020  volume=66,418  draw=101   AUC 0.743   19 s
+----- stdout -----
+E4b  tfidf_content   window=since-2018  volume=177,749  draw=101   AUC 0.743   19 s
+----- stdout -----
+E4b  tfidf_content   window=since-2016  volume=320,400  draw=101   AUC 0.743   19 s
+----- stdout -----
+E4b  tfidf_content   window=since-2020  volume=66,418  draw=102   AUC 0.743   19 s
+----- stdout -----
+E4b  tfidf_content   window=since-2018  volume=177,749  draw=102   AUC 0.743   19 s
+----- stdout -----
+E4b  tfidf_content   window=since-2016  volume=320,400  draw=102   AUC 0.743   19 s
+----- stdout -----
+E4b  tfidf_content   window=since-2020  volume=66,418  draw=103   AUC 0.743   19 s
+----- stdout -----
+E4b  tfidf_content   window=since-2018  volume=177,749  draw=103   AUC 0.743   19 s
+----- stdout -----
+E4b  tfidf_content   window=since-2016  volume=320,400  draw=103   AUC 0.743   19 s
+----- stdout -----
+E4b  tfidf_content   window=since-2020  volume=66,418  draw=104   AUC 0.743   19 s
+----- stdout -----
+E4b  tfidf_content   window=since-2018  volume=177,749  draw=104   AUC 0.743   20 s
+----- stdout -----
+E4b  tfidf_content   window=since-2016  volume=320,400  draw=104   AUC 0.743   20 s
+----- stdout -----
+E4b  tfidf_content   window=since-2020  volume=66,418  draw=105   AUC 0.743   19 s
+----- stdout -----
+E4b  tfidf_content   window=since-2018  volume=177,749  draw=105   AUC 0.743   19 s
+----- stdout -----
+E4b  tfidf_content   window=since-2016  volume=320,400  draw=105   AUC 0.743   19 s
+----- stdout -----
+E4b  itemknn_svd     window=since-2020  volume=66,418  draw=101   AUC 0.572   1 s
+----- stdout -----
+E4b  itemknn_svd     window=since-2018  volume=177,749  draw=101   AUC 0.639   2 s
+----- stdout -----
+E4b  itemknn_svd     window=since-2016  volume=320,400  draw=101   AUC 0.669   2 s
+----- stdout -----
+E4b  itemknn_svd     window=since-2020  volume=66,418  draw=102   AUC 0.576   1 s
+----- stdout -----
+E4b  itemknn_svd     window=since-2018  volume=177,749  draw=102   AUC 0.640   2 s
+----- stdout -----
+E4b  itemknn_svd     window=since-2016  volume=320,400  draw=102   AUC 0.660   2 s
+----- stdout -----
+E4b  itemknn_svd     window=since-2020  volume=66,418  draw=103   AUC 0.571   1 s
+----- stdout -----
+E4b  itemknn_svd     window=since-2018  volume=177,749  draw=103   AUC 0.638   2 s
+----- stdout -----
+E4b  itemknn_svd     window=since-2016  volume=320,400  draw=103   AUC 0.667   2 s
+----- stdout -----
+E4b  itemknn_svd     window=since-2020  volume=66,418  draw=104   AUC 0.568   1 s
+----- stdout -----
+E4b  itemknn_svd     window=since-2018  volume=177,749  draw=104   AUC 0.624   2 s
+----- stdout -----
+E4b  itemknn_svd     window=since-2016  volume=320,400  draw=104   AUC 0.659   2 s
+----- stdout -----
+E4b  itemknn_svd     window=since-2020  volume=66,418  draw=105   AUC 0.573   1 s
+----- stdout -----
+E4b  itemknn_svd     window=since-2018  volume=177,749  draw=105   AUC 0.633   2 s
+----- stdout -----
+E4b  itemknn_svd     window=since-2016  volume=320,400  draw=105   AUC 0.662   2 s
+----- stdout -----
+E4b  linden          window=since-2020  volume=66,418  draw=101   AUC 0.607   1 s
+----- stdout -----
+E4b  linden          window=since-2018  volume=177,749  draw=101   AUC 0.641   2 s
+----- stdout -----
+E4b  linden          window=since-2016  volume=320,400  draw=101   AUC 0.644   2 s
+----- stdout -----
+E4b  linden          window=since-2020  volume=66,418  draw=102   AUC 0.608   2 s
+----- stdout -----
+E4b  linden          window=since-2018  volume=177,749  draw=102   AUC 0.638   2 s
+----- stdout -----
+E4b  linden          window=since-2016  volume=320,400  draw=102   AUC 0.636   2 s
+----- stdout -----
+E4b  linden          window=since-2020  volume=66,418  draw=103   AUC 0.610   1 s
+----- stdout -----
+E4b  linden          window=since-2018  volume=177,749  draw=103   AUC 0.645   2 s
+----- stdout -----
+E4b  linden          window=since-2016  volume=320,400  draw=103   AUC 0.642   2 s
+----- stdout -----
+E4b  linden          window=since-2020  volume=66,418  draw=104   AUC 0.606   1 s
+----- stdout -----
+E4b  linden          window=since-2018  volume=177,749  draw=104   AUC 0.640   2 s
+----- stdout -----
+E4b  linden          window=since-2016  volume=320,400  draw=104   AUC 0.640   2 s
+----- stdout -----
+E4b  linden          window=since-2020  volume=66,418  draw=105   AUC 0.600   1 s
+----- stdout -----
+E4b  linden          window=since-2018  volume=177,749  draw=105   AUC 0.633   2 s
+----- stdout -----
+E4b  linden          window=since-2016  volume=320,400  draw=105   AUC 0.641   2 s
+----- stdout -----
+E4b  svd             window=since-2020  volume=66,418  draw=101   AUC 0.637   1 s
+----- stdout -----
+E4b  svd             window=since-2018  volume=177,749  draw=101   AUC 0.681   1 s
+----- stdout -----
+E4b  svd             window=since-2016  volume=320,400  draw=101   AUC 0.685   1 s
+----- stdout -----
+E4b  svd             window=since-2020  volume=66,418  draw=102   AUC 0.631   1 s
+----- stdout -----
+E4b  svd             window=since-2018  volume=177,749  draw=102   AUC 0.685   1 s
+----- stdout -----
+E4b  svd             window=since-2016  volume=320,400  draw=102   AUC 0.685   1 s
+----- stdout -----
+E4b  svd             window=since-2020  volume=66,418  draw=103   AUC 0.626   1 s
+----- stdout -----
+E4b  svd             window=since-2018  volume=177,749  draw=103   AUC 0.670   1 s
+----- stdout -----
+E4b  svd             window=since-2016  volume=320,400  draw=103   AUC 0.698   1 s
+----- stdout -----
+E4b  svd             window=since-2020  volume=66,418  draw=104   AUC 0.638   1 s
+----- stdout -----
+E4b  svd             window=since-2018  volume=177,749  draw=104   AUC 0.685   1 s
+----- stdout -----
+E4b  svd             window=since-2016  volume=320,400  draw=104   AUC 0.686   1 s
+----- stdout -----
+E4b  svd             window=since-2020  volume=66,418  draw=105   AUC 0.641   1 s
+----- stdout -----
+E4b  svd             window=since-2018  volume=177,749  draw=105   AUC 0.683   1 s
+----- stdout -----
+E4b  svd             window=since-2016  volume=320,400  draw=105   AUC 0.692   1 s
+------------------
+
+[31m---------------------------------------------------------------------------[39m
+[31mRuntimeError[39m                              Traceback (most recent call last)
+[36mCell[39m[36m [39m[32mIn[9][39m[32m, line 7[39m
+[32m      3[39m [38;5;28;01mfor[39;00m platform [38;5;28;01min[39;00m PLATFORMS:
+[32m      4[39m     [38;5;28;01mfor[39;00m seed [38;5;28;01min[39;00m settings.E4B_SEEDS:
+[32m      5[39m         [38;5;28;01mfor[39;00m date [38;5;28;01min[39;00m settings.E4B_DELETE_BEFORE:
+[32m      6[39m             condition = {[33m"window"[39m: cut_label(date), [33m"volume"[39m: len(cuts[date]), [33m"draw"[39m: seed}
+[32m----> [39m[32m7[39m             outcome = run.run_cell([33m"E4b"[39m, DOMAIN, platform, condition, cuts[date], data, seed=seed)
+[32m      8[39m             [38;5;28;01mif[39;00m outcome[[33m"status"[39m] == [33m"computed"[39m:
+[32m      9[39m                 computed += [32m1[39m
+[32m     10[39m             [38;5;28;01melse[39;00m:
+
+[36mFile [39m[32m/workspace/experiments_v4/amazon/run.py:91[39m, in [36mrun_cell[39m[34m(experiment, domain, platform, condition, train_cell, data, seed, budget_reference, focal_items)[39m
+[32m     88[39m [38;5;28;01mif[39;00m budget_reference [38;5;129;01mis[39;00m [38;5;28;01mNone[39;00m:
+[32m     89[39m     budget_reference = data.network_train
+[32m     90[39m model = [30;43mmake_model[39;49m[30;43m([39;49m[30;43mplatform[39;49m[30;43m,[39;49m[30;43m [39;49m[30;43mseed[39;49m[30;43m=[39;49m[30;43mseed[39;49m[30;43m,[39;49m[30;43m [39;49m[30;43mvalidation[39;49m[30;43m=[39;49m[30;43mdata[39;49m[30;43m.[39;49m[30;43mvalidation_history[39;49m[30;43m,[39;49m
+[32m---> [39m[32m91[39m [30;43m                   [39;49m[30;43mfull_network[39;49m[30;43m=[39;49m[30;43mbudget_reference[39;49m[30;43m,[39;49m[30;43m [39;49m[30;43mfocal_items[39;49m[30;43m=[39;49m[30;43mfocal_items[39;49m[30;43m)[39;49m[30;43m.[39;49m[30;43mfit[39;49m[30;43m([39;49m[30;43mtrain_cell[39;49m[30;43m)[39;49m
+[32m     92[39m ranks = evaluate.rank_targets(model, data.cohort, data.history, data.catalog, seed=seed)
+[32m     93[39m seconds = time.time() - started
+
+[36mFile [39m[32m/workspace/experiments_v4/amazon/models/boosting.py:117[39m, in [36mXGBoostStrict.fit[39m[34m(self, network)[39m
+[32m    115[39m [38;5;28;01mdef[39;00m[38;5;250m [39m[34mfit[39m([38;5;28mself[39m, network: pd.DataFrame) -> [33m"[39m[33mXGBoostStrict[39m[33m"[39m:
+[32m    116[39m     [38;5;28;01mfrom[39;00m[38;5;250m [39m[34;01m.[39;00m[34;01mneural[39;00m[38;5;250m [39m[38;5;28;01mimport[39;00m one_runtime_only
+[32m--> [39m[32m117[39m     [30;43mone_runtime_only[39;49m[30;43m([39;49m[30;43m"[39;49m[30;43mtorch[39;49m[30;43m"[39;49m[30;43m,[39;49m[30;43m [39;49m[30;43m"[39;49m[30;43mxgboost[39;49m[30;43m"[39;49m[30;43m)[39;49m
+[32m    118[39m     [38;5;28;01mimport[39;00m[38;5;250m [39m[34;01mxgboost[39;00m
+[32m    119[39m     [38;5;28;01mfrom[39;00m[38;5;250m [39m[34;01msklearn[39;00m[34;01m.[39;00m[34;01mdecomposition[39;00m[38;5;250m [39m[38;5;28;01mimport[39;00m TruncatedSVD
+
+[36mFile [39m[32m/workspace/experiments_v4/amazon/models/neural.py:66[39m, in [36mone_runtime_only[39m[34m(other, this)[39m
+[32m     64[39m [38;5;28;01mimport[39;00m[38;5;250m [39m[34;01msys[39;00m
+[32m     65[39m [38;5;28;01mif[39;00m other [38;5;129;01min[39;00m sys.modules:
+[32m---> [39m[32m66[39m     [38;5;28;01mraise[39;00m [38;5;167;01mRuntimeError[39;00m([33mf[39m[33m"[39m[38;5;132;01m{[39;00mthis[38;5;132;01m}[39;00m[33m cannot run in a process that has already used [39m[38;5;132;01m{[39;00mother[38;5;132;01m}[39;00m[33m: [39m[33m"[39m
+[32m     67[39m                        [33mf[39m[33m"[39m[33mrun the neural models in their own process (PLATFORMS=twotower_v2,bert4rec)[39m[33m"[39m)
+
+[31mRuntimeError[39m: xgboost cannot run in a process that has already used torch: run the neural models in their own process (PLATFORMS=twotower_v2,bert4rec)
+

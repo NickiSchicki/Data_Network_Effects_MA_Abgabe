@@ -1,0 +1,10 @@
+platform,own-data score,E (H1a),Δ growth,S (H2),newer data better (H4),H5 supported,H6a holds,H6b own better,verdict
+random,0,False,0.0015938937911581033,,,,False,False,None
+popularity,1,True,0.16808685629690331,True,True,True,False,True,Strong
+tfidf_content,0,False,0.0,,,,False,False,None
+itemknn_svd,2,True,0.25787377530877925,False,True,True,True,True,Weak
+linden,2,True,0.13040039825522565,False,True,False,False,True,Weak
+svd,2,True,0.16737586317405662,False,True,True,True,True,Weak
+xgboost_strict,2,True,0.20535959196398415,False,True,True,True,True,Weak
+twotower_v2,2,True,0.2756107554531752,False,False,True,False,True,Weak
+bert4rec,2,True,0.1608698458385879,True,True,True,True,True,Strong

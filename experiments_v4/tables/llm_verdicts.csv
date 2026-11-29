@@ -1,0 +1,4 @@
+platform,own-data score,E (H1a),Δ growth,S (H2),newer data better (H4),H5 supported,H6a holds,H6b own better,verdict
+unigram,1,True,0.002910740331651598,True,True,False,,,Strong
+ngram,2,True,0.7278167710113959,True,True,False,False,True,Strong
+transformer_13m,2,True,0.6689244408740733,True,True,False,True,True,Strong

@@ -1,0 +1,2 @@
+platform,test,statistic,df,p,models,gains
+amazon,"equal growth gains across the learning models (Wald, clustered by user)",892.9376183841562,5,0.0,"itemknn_svd, linden, svd, xgboost_strict, twotower_v2, bert4rec","0.2579, 0.1304, 0.1674, 0.2054, 0.2756, 0.1609"

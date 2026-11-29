@@ -1,0 +1,35 @@
+model,block,term,estimate,se,se_user,df,p,stars,separate_estimate
+unigram,H1,per doubling of the volume along the growth path,0.000289028871402201,3.247963249049184e-05,1.652597281102848e-05,49.0,8.34883687700159e-12,***,0.0002890288714022
+unigram,H2,per doubling of users at the small volume (6 million bytes),0.00014540137242240352,2.105551908833659e-05,2.815359098559107e-05,14.0,7.25879101190215e-06,***,0.0001454013724224
+unigram,H2,per doubling of users at the large volume (11 million bytes),-1.8735178253259263e-05,4.267275406975786e-05,2.4999398938631657e-05,4.0,0.6833047866569533,,-1.8735178253259595e-05
+unigram,H4,per window of two years older data,-0.0003862745892064464,8.23114783631173e-05,8.639537195154368e-05,9.0,0.0011315279422923863,**,-0.0003862745892064
+unigram,fit,"R2 of the cell means, all cells",0.7813512206485037,,,,,,
+unigram,fit,R2 of the cell means within the experiments,0.7511670860628157,,,,,,
+unigram,fit,R2 of the single users (with their levels),0.9986579613813418,,,,,,
+unigram,fit,R2 within users,0.02479061393644766,,,,,,
+unigram,fit,cells,100.0,,,,,,
+unigram,fit,users,859.0,,,,,,
+ngram,H1,per doubling of the volume along the growth path,0.08190641796037273,0.001961365272567994,0.00037667385108008754,39.0,5.457891646489738e-34,***,0.0817881473148833
+ngram,H2,per doubling of users at the small volume (6 million bytes),0.004825420237482244,0.0005737802468713701,0.00025767614458404323,14.0,7.618861650442196e-07,***,0.0048254202374822
+ngram,H2,per doubling of users at the large volume (11 million bytes),0.0021521842536733117,0.0003825047535008048,0.0003354908893796921,4.0,0.0049073162653635325,**,0.0021521842536733
+ngram,H4,per window of two years older data,-0.01000629841067167,0.0006521806380968407,0.0006835960404895314,9.0,9.269230952010597e-08,***,-0.0100062984106716
+ngram,H6,"per doubling of the volume with foreign data, 40 % base (16,196 users)",-0.006169130584407379,0.000941849615766799,0.0006136800124427098,9.0,0.00010516907108576433,***,-0.0061691305844073
+ngram,H6,"per doubling of the volume with foreign data, 5 % base (2,025 users)",-0.0005969815070597887,0.0006196164361514857,0.0005429697729697835,9.0,0.36048338854482564,,-0.0005969815070597
+ngram,fit,"R2 of the cell means, all cells",0.9823370082787217,,,,,,
+ngram,fit,R2 of the cell means within the experiments,0.9776696547914882,,,,,,
+ngram,fit,R2 of the single users (with their levels),0.973185458276993,,,,,,
+ngram,fit,R2 within users,0.9378055880705525,,,,,,
+ngram,fit,cells,120.0,,,,,,
+ngram,fit,users,859.0,,,,,,
+transformer_13m,H1,per doubling of the volume along the growth path,0.07370175584068588,0.0034318281569653258,0.0003002158664024091,39.0,3.254933502198722e-23,***,0.0735328232012665
+transformer_13m,H2,per doubling of users at the small volume (6 million bytes),0.0022855260796929818,0.0004129833604548434,0.00014815721149407743,14.0,7.359682907591964e-05,***,0.0022855260796929
+transformer_13m,H2,per doubling of users at the large volume (11 million bytes),0.0003434265869474133,0.0010429743074457914,0.0002573154391097833,4.0,0.7584668767183629,,0.0003434265869474
+transformer_13m,H4,per window of two years older data,-0.006037387190757447,0.0004498043507129783,0.00032639642400004336,9.0,2.9498700662156973e-07,***,-0.0060373871907574
+transformer_13m,H6,"per doubling of the volume with foreign data, 40 % base (16,196 users)",-0.025940860437046305,0.0008142445356916252,0.00041933191385377206,9.0,1.4525118873376047e-10,***,-0.0259408604370462
+transformer_13m,H6,"per doubling of the volume with foreign data, 5 % base (2,025 users)",0.008551453882982389,0.0018856114479486742,0.00037470618880842553,9.0,0.0014157949817634285,**,0.0085514538829823
+transformer_13m,fit,"R2 of the cell means, all cells",0.9362675461288527,,,,,,
+transformer_13m,fit,R2 of the cell means within the experiments,0.9186902456656089,,,,,,
+transformer_13m,fit,R2 of the single users (with their levels),0.9402407755145523,,,,,,
+transformer_13m,fit,R2 within users,0.8968813414761135,,,,,,
+transformer_13m,fit,cells,120.0,,,,,,
+transformer_13m,fit,users,859.0,,,,,,

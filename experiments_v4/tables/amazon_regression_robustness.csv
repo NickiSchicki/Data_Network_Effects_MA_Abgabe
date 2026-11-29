@@ -1,0 +1,132 @@
+platform,check,model,term,estimate,se,note
+amazon,Toys_and_Games,popularity,growth gain G,0.16949611837304832,0.005890316153821404,11 sizes x 3 draws
+amazon,Toys_and_Games,itemknn_svd,growth gain G,0.12256497431873715,0.004982078593866238,11 sizes x 3 draws
+amazon,Toys_and_Games,linden,growth gain G,0.035221519965516424,0.0046279103103626235,11 sizes x 3 draws
+amazon,Toys_and_Games,svd,growth gain G,0.12345870512545168,0.00529142710870435,11 sizes x 3 draws
+amazon,Toys_and_Games,xgboost_strict,growth gain G,0.14441331699787116,0.005524355272634607,11 sizes x 3 draws
+amazon,Toys_and_Games,twotower_v2,growth gain G,0.18756010126068712,0.004813231375516721,11 sizes x 3 draws
+amazon,Toys_and_Games,bert4rec,growth gain G,0.15921409794934538,0.005766380796975646,11 sizes x 3 draws
+amazon,Movies_and_TV,popularity,growth gain G,0.1550924301852485,0.005599681166771829,11 sizes x 3 draws
+amazon,Movies_and_TV,itemknn_svd,growth gain G,0.20509723543310035,0.004889113440456926,11 sizes x 3 draws
+amazon,Movies_and_TV,linden,growth gain G,0.055447505078379,0.004697443742018001,11 sizes x 3 draws
+amazon,Movies_and_TV,svd,growth gain G,0.18136446200313414,0.005167429128624543,11 sizes x 3 draws
+amazon,Movies_and_TV,xgboost_strict,growth gain G,0.17006918931530396,0.005163305828494388,11 sizes x 3 draws
+amazon,Movies_and_TV,twotower_v2,growth gain G,0.19116729400178314,0.004996439136553061,11 sizes x 3 draws
+amazon,Movies_and_TV,bert4rec,growth gain G,0.18503601639739167,0.005238165875152888,11 sizes x 3 draws
+amazon,S1 3-core,popularity,largest - smallest network (paired),0.3349933718750919,0.003093670594115256,"670 vs 267,856 users"
+amazon,S1 3-core,itemknn_svd,largest - smallest network (paired),0.2865186180906158,0.004375658642247106,"670 vs 267,856 users"
+amazon,S1 3-core,linden,largest - smallest network (paired),0.14724829603291667,0.004802912279327598,"670 vs 267,856 users"
+amazon,S1 3-core,svd,largest - smallest network (paired),0.2479597681010611,0.004871631413721985,"670 vs 267,856 users"
+amazon,S1 3-core,xgboost_strict,largest - smallest network (paired),0.3259608882038003,0.0037667613717516607,"670 vs 267,856 users"
+amazon,metric hit10,popularity,growth gain G,0.00880000000000002,0.0016739003549773182,
+amazon,metric hit10,popularity,"breadth per doubling of users at the small volume (13,300 interactions)",0.0001499999999993236,0.0003976298654715241,
+amazon,metric hit10,popularity,"breadth per doubling of users at the large volume (66,500 interactions)",-3.3333333333383025e-05,0.00019152167859912099,
+amazon,metric hit10,itemknn_svd,growth gain G,0.005466666666666635,0.0011311165709057774,
+amazon,metric hit10,itemknn_svd,"breadth per doubling of users at the small volume (13,300 interactions)",-0.0006333333333342306,0.00043709457304370885,
+amazon,metric hit10,itemknn_svd,"breadth per doubling of users at the large volume (66,500 interactions)",-0.00063333333333358,0.00034788568158585566,
+amazon,metric hit10,linden,growth gain G,0.009033333333333388,0.0017592935389743427,
+amazon,metric hit10,linden,"breadth per doubling of users at the small volume (13,300 interactions)",0.00018333333333349903,0.00042661924762100783,
+amazon,metric hit10,linden,"breadth per doubling of users at the large volume (66,500 interactions)",-0.00016666666666667734,0.00034485628019343187,
+amazon,metric hit10,svd,growth gain G,0.006166666666666691,0.0012229812742825062,
+amazon,metric hit10,svd,"breadth per doubling of users at the small volume (13,300 interactions)",-0.0004000000000009378,0.0004994878203592334,
+amazon,metric hit10,svd,"breadth per doubling of users at the large volume (66,500 interactions)",-0.0007333333333330771,0.0005163245361076722,
+amazon,metric hit10,xgboost_strict,growth gain G,0.00760000000000003,0.0011996181853647942,
+amazon,metric hit10,xgboost_strict,"breadth per doubling of users at the small volume (13,300 interactions)",0.00014999999999967952,0.0004038705907462839,
+amazon,metric hit10,xgboost_strict,"breadth per doubling of users at the large volume (66,500 interactions)",-0.0013999999999994156,0.0004209433647504316,
+amazon,metric hit10,twotower_v2,growth gain G,0.001599999999999916,0.0003184467058848466,
+amazon,metric hit10,twotower_v2,"breadth per doubling of users at the small volume (13,300 interactions)",1.5992168529445474e-16,0.0003536221205801315,
+amazon,metric hit10,twotower_v2,"breadth per doubling of users at the large volume (66,500 interactions)",-0.000733333333333816,0.0002864871096565221,
+amazon,metric hit10,bert4rec,growth gain G,0.009933333333333327,0.0017567261922036273,
+amazon,metric hit10,bert4rec,"breadth per doubling of users at the small volume (13,300 interactions)",-0.0004333333333347525,0.0006065131202963104,
+amazon,metric hit10,bert4rec,"breadth per doubling of users at the large volume (66,500 interactions)",0.0004999999999992532,0.00023320001827060606,
+amazon,metric hit50,popularity,growth gain G,0.020466666666666855,0.0025877225354940716,
+amazon,metric hit50,popularity,"breadth per doubling of users at the small volume (13,300 interactions)",0.0002499999999973528,0.0008006632683230656,
+amazon,metric hit50,popularity,"breadth per doubling of users at the large volume (66,500 interactions)",6.666666666661876e-05,0.0002867973341985684,
+amazon,metric hit50,itemknn_svd,growth gain G,0.02893333333333357,0.0028514524422448596,
+amazon,metric hit50,itemknn_svd,"breadth per doubling of users at the small volume (13,300 interactions)",0.0012666666666674127,0.0008983323852235666,
+amazon,metric hit50,itemknn_svd,"breadth per doubling of users at the large volume (66,500 interactions)",-0.004466666666666352,0.0007499714231752009,
+amazon,metric hit50,linden,growth gain G,0.027766666666666627,0.0031053854778090146,
+amazon,metric hit50,linden,"breadth per doubling of users at the small volume (13,300 interactions)",0.00030000000000010937,0.0009467996289129404,
+amazon,metric hit50,linden,"breadth per doubling of users at the large volume (66,500 interactions)",-0.002433333333333393,0.0008106606044993551,
+amazon,metric hit50,svd,growth gain G,0.015866666666666942,0.0021427087562729853,
+amazon,metric hit50,svd,"breadth per doubling of users at the small volume (13,300 interactions)",-0.0008166666666684991,0.000931458486256951,
+amazon,metric hit50,svd,"breadth per doubling of users at the large volume (66,500 interactions)",-0.0015333333333334713,0.0007842263038322124,
+amazon,metric hit50,xgboost_strict,growth gain G,0.026066666666666665,0.0024322436142646085,
+amazon,metric hit50,xgboost_strict,"breadth per doubling of users at the small volume (13,300 interactions)",0.000466666666666172,0.0008417458857022757,
+amazon,metric hit50,xgboost_strict,"breadth per doubling of users at the large volume (66,500 interactions)",-0.0015333333333324858,0.0009295141530931561,
+amazon,metric hit50,twotower_v2,growth gain G,0.0079666666666666,0.0009081410593414067,
+amazon,metric hit50,twotower_v2,"breadth per doubling of users at the small volume (13,300 interactions)",-1.6666666666782294e-05,0.0007666344284842243,
+amazon,metric hit50,twotower_v2,"breadth per doubling of users at the large volume (66,500 interactions)",-0.0012999999999997148,0.0006312530695351906,
+amazon,metric hit50,bert4rec,growth gain G,0.02269999999999996,0.0026354090112850623,
+amazon,metric hit50,bert4rec,"breadth per doubling of users at the small volume (13,300 interactions)",-1.6666666669355472e-05,0.0010053211003388973,
+amazon,metric hit50,bert4rec,"breadth per doubling of users at the large volume (66,500 interactions)",9.999999999947091e-05,0.0004888542136626429,
+amazon,metric ndcg10,popularity,growth gain G,0.004346793828437574,0.0009357456602239621,
+amazon,metric ndcg10,popularity,"breadth per doubling of users at the small volume (13,300 interactions)",-6.76801299284556e-05,0.00014426187686460194,
+amazon,metric ndcg10,popularity,"breadth per doubling of users at the large volume (66,500 interactions)",4.6936435545789063e-05,8.478166496943326e-05,
+amazon,metric ndcg10,itemknn_svd,growth gain G,0.0024750798963102108,0.0005848776066919857,
+amazon,metric ndcg10,itemknn_svd,"breadth per doubling of users at the small volume (13,300 interactions)",-0.00039922671201198727,0.0002332181980783527,
+amazon,metric ndcg10,itemknn_svd,"breadth per doubling of users at the large volume (66,500 interactions)",-0.00023823669740290868,0.00017506473810190433,
+amazon,metric ndcg10,linden,growth gain G,0.00520784487993401,0.0011149010550177301,
+amazon,metric ndcg10,linden,"breadth per doubling of users at the small volume (13,300 interactions)",3.3307363289164e-05,0.00020226750733334795,
+amazon,metric ndcg10,linden,"breadth per doubling of users at the large volume (66,500 interactions)",-2.74862793916947e-05,0.00017048991292121298,
+amazon,metric ndcg10,svd,growth gain G,0.0028520677891532903,0.0006813959470720977,
+amazon,metric ndcg10,svd,"breadth per doubling of users at the small volume (13,300 interactions)",8.619731619448386e-05,0.0002315900196721018,
+amazon,metric ndcg10,svd,"breadth per doubling of users at the large volume (66,500 interactions)",-0.0003827591637673838,0.0003554242631914158,
+amazon,metric ndcg10,xgboost_strict,growth gain G,0.003672394790302028,0.0006387073256995735,
+amazon,metric ndcg10,xgboost_strict,"breadth per doubling of users at the small volume (13,300 interactions)",3.0849488791814406e-05,0.00022987374624641147,
+amazon,metric ndcg10,xgboost_strict,"breadth per doubling of users at the large volume (66,500 interactions)",-0.0005006756777047848,0.00021420763224412351,
+amazon,metric ndcg10,twotower_v2,growth gain G,0.0006235660759791598,0.00015548773181963167,
+amazon,metric ndcg10,twotower_v2,"breadth per doubling of users at the small volume (13,300 interactions)",8.550312497611482e-05,0.00015614697986796576,
+amazon,metric ndcg10,twotower_v2,"breadth per doubling of users at the large volume (66,500 interactions)",-0.0003536288607738205,0.00014224024298810318,
+amazon,metric ndcg10,bert4rec,growth gain G,0.004880717892867893,0.0009611762869446748,
+amazon,metric ndcg10,bert4rec,"breadth per doubling of users at the small volume (13,300 interactions)",-0.0004991945625125144,0.00035028412471683676,
+amazon,metric ndcg10,bert4rec,"breadth per doubling of users at the large volume (66,500 interactions)",0.0003081264296732576,0.00013985134936183127,
+amazon,metric mrr,popularity,growth gain G,0.0038994018863954486,0.0008194378296334339,
+amazon,metric mrr,popularity,"breadth per doubling of users at the small volume (13,300 interactions)",-0.0001047448627494832,0.00014798591402029123,
+amazon,metric mrr,popularity,"breadth per doubling of users at the large volume (66,500 interactions)",9.033405527788216e-05,6.906622721113918e-05,
+amazon,metric mrr,itemknn_svd,growth gain G,0.0034614819472203514,0.0004662092197542959,
+amazon,metric mrr,itemknn_svd,"breadth per doubling of users at the small volume (13,300 interactions)",-0.00025380344923431385,0.0001926949594397338,
+amazon,metric mrr,itemknn_svd,"breadth per doubling of users at the large volume (66,500 interactions)",-0.0004144277588267148,0.00014441252033545591,
+amazon,metric mrr,linden,growth gain G,0.005423187895057332,0.0009947954829653512,
+amazon,metric mrr,linden,"breadth per doubling of users at the small volume (13,300 interactions)",1.535482485112077e-05,0.00016055971346498791,
+amazon,metric mrr,linden,"breadth per doubling of users at the large volume (66,500 interactions)",-0.00016357724659190053,0.00013263993130300513,
+amazon,metric mrr,svd,growth gain G,0.002916246455701702,0.0005744066197878649,
+amazon,metric mrr,svd,"breadth per doubling of users at the small volume (13,300 interactions)",0.0002461774786994997,0.00018337781301696723,
+amazon,metric mrr,svd,"breadth per doubling of users at the large volume (66,500 interactions)",-0.0003889735265020471,0.0003143013502198803,
+amazon,metric mrr,xgboost_strict,growth gain G,0.003978311768957902,0.0005132865513407296,
+amazon,metric mrr,xgboost_strict,"breadth per doubling of users at the small volume (13,300 interactions)",-1.3684492178678076e-05,0.00019422266013744235,
+amazon,metric mrr,xgboost_strict,"breadth per doubling of users at the large volume (66,500 interactions)",-0.0002462595836134117,0.00018090042598072203,
+amazon,metric mrr,twotower_v2,growth gain G,0.001126182098815777,0.00013849647788480405,
+amazon,metric mrr,twotower_v2,"breadth per doubling of users at the small volume (13,300 interactions)",0.00010064320679932012,0.00011740320926308553,
+amazon,metric mrr,twotower_v2,"breadth per doubling of users at the large volume (66,500 interactions)",-0.00031506969055412063,0.0001154756838201877,
+amazon,metric mrr,bert4rec,growth gain G,0.004275442031905866,0.0007933239474001673,
+amazon,metric mrr,bert4rec,"breadth per doubling of users at the small volume (13,300 interactions)",-0.0005131812417590166,0.0002832710892487156,
+amazon,metric mrr,bert4rec,"breadth per doubling of users at the large volume (66,500 interactions)",0.00022937669671700185,0.00014363052022387164,
+amazon,E7 reference cells vs the E1 curve,popularity,Movies@20%,0.005707306731587258,,"reference mean 0.6698, curve 0.6641, 5 cells"
+amazon,E7 reference cells vs the E1 curve,popularity,Movies@60%,0.0001083381521926885,,"reference mean 0.6766, curve 0.6765, 5 cells"
+amazon,E7 reference cells vs the E1 curve,popularity,Toys@20%,0.005838275886659305,,"reference mean 0.6656, curve 0.6598, 5 cells"
+amazon,E7 reference cells vs the E1 curve,popularity,Toys@60%,0.00022716765680708129,,"reference mean 0.6765, curve 0.6763, 5 cells"
+amazon,E7 reference cells vs the E1 curve,itemknn_svd,Movies@20%,0.002169462601176675,,"reference mean 0.7051, curve 0.7029, 5 cells"
+amazon,E7 reference cells vs the E1 curve,itemknn_svd,Movies@60%,0.0009253101138015918,,"reference mean 0.7574, curve 0.7565, 5 cells"
+amazon,E7 reference cells vs the E1 curve,itemknn_svd,Toys@20%,-0.0024943419755765195,,"reference mean 0.6889, curve 0.6914, 5 cells"
+amazon,E7 reference cells vs the E1 curve,itemknn_svd,Toys@60%,-0.00046809468229136453,,"reference mean 0.7501, curve 0.7506, 5 cells"
+amazon,E7 reference cells vs the E1 curve,linden,Movies@20%,0.0012362060210331371,,"reference mean 0.5974, curve 0.5961, 5 cells"
+amazon,E7 reference cells vs the E1 curve,linden,Movies@60%,0.004946774909557083,,"reference mean 0.6328, curve 0.6278, 5 cells"
+amazon,E7 reference cells vs the E1 curve,linden,Toys@20%,0.0006989589006128893,,"reference mean 0.5913, curve 0.5906, 5 cells"
+amazon,E7 reference cells vs the E1 curve,linden,Toys@60%,0.003301796195186002,,"reference mean 0.6266, curve 0.6233, 5 cells"
+amazon,E7 reference cells vs the E1 curve,svd,Movies@20%,0.0061716861112810495,,"reference mean 0.6311, curve 0.6250, 5 cells"
+amazon,E7 reference cells vs the E1 curve,svd,Movies@60%,0.00044953229273114736,,"reference mean 0.6662, curve 0.6658, 5 cells"
+amazon,E7 reference cells vs the E1 curve,svd,Toys@20%,0.0055915165454991644,,"reference mean 0.6224, curve 0.6168, 5 cells"
+amazon,E7 reference cells vs the E1 curve,svd,Toys@60%,-0.00044916780793458067,,"reference mean 0.6608, curve 0.6613, 5 cells"
+amazon,E7 reference cells vs the E1 curve,xgboost_strict,Movies@20%,0.007594820117949208,,"reference mean 0.6632, curve 0.6556, 5 cells"
+amazon,E7 reference cells vs the E1 curve,xgboost_strict,Movies@60%,0.0005528141388408958,,"reference mean 0.7070, curve 0.7064, 5 cells"
+amazon,E7 reference cells vs the E1 curve,xgboost_strict,Toys@20%,0.0015151692683211815,,"reference mean 0.6472, curve 0.6457, 5 cells"
+amazon,E7 reference cells vs the E1 curve,xgboost_strict,Toys@60%,0.0017033672415092127,,"reference mean 0.7027, curve 0.7010, 5 cells"
+amazon,E7 reference cells vs the E1 curve,twotower_v2,Movies@20%,-0.005129776270481945,,"reference mean 0.7370, curve 0.7421, 5 cells"
+amazon,E7 reference cells vs the E1 curve,twotower_v2,Movies@60%,0.0035341369266992384,,"reference mean 0.7786, curve 0.7750, 5 cells"
+amazon,E7 reference cells vs the E1 curve,twotower_v2,Toys@20%,-0.001673609298819878,,"reference mean 0.7318, curve 0.7334, 5 cells"
+amazon,E7 reference cells vs the E1 curve,twotower_v2,Toys@60%,-0.0001098531331528152,,"reference mean 0.7736, curve 0.7737, 5 cells"
+amazon,E7 reference cells vs the E1 curve,bert4rec,Movies@20%,0.006133000839870784,,"reference mean 0.6680, curve 0.6619, 5 cells"
+amazon,E7 reference cells vs the E1 curve,bert4rec,Movies@60%,0.03232038055095432,,"reference mean 0.7052, curve 0.6729, 5 cells"
+amazon,E7 reference cells vs the E1 curve,bert4rec,Toys@20%,0.004891958428235199,,"reference mean 0.6635, curve 0.6586, 5 cells"
+amazon,E7 reference cells vs the E1 curve,bert4rec,Toys@60%,0.0015203088460062908,,"reference mean 0.6750, curve 0.6735, 5 cells"

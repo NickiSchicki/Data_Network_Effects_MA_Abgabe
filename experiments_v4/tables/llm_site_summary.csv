@@ -1,0 +1,14 @@
+quantity,scifi.stackexchange.com,cooking.stackexchange.com
+documents,563986,188974
+bytes before the cutoff,231597068,67480618
+bytes after the cutoff,60060496,16706775
+cohort,859,344
+low_history,523,229
+no history at all,400,156
+"1 to 3,999 bytes of history",123,73
+warm,336,115
+"cohort history, capped (never training data)",10308103,2768701
+"cohort history, uncapped",23955056,5957113
+validation,150,150
+network authors,40491,22113
+network bytes (capped),101319550,36970787

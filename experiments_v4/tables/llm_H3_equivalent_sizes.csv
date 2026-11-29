@@ -1,0 +1,4 @@
+model (row) reaches the level of the model (column) at ... authors,unigram,ngram,transformer_13m,cross_site,untrained
+unigram,21734.846817877977,,,,101.0
+ngram,101.0,40491.000000000015,,12090.962664421302,101.0
+transformer_13m,101.0,1204.662097697615,40491.000000000015,688.4069340040111,101.0

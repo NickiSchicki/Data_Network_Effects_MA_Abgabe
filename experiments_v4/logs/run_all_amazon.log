@@ -1,0 +1,26 @@
+# dne-v4-amazon, 2026-10-23, times UTC. The pod's own file was lost with the
+# pod (DESIGN.md Section 13, "How the run went"); these lines are the ones the
+# monitoring read from it during the run. "exit 0" was printed for every lane
+# by the run_all.sh of that day (it read $? after a command substitution);
+# the S1 first start and the E4 bert4rec / cpu lanes had in fact failed and
+# were repaired by the reruns listed.
+14:40 amazon_05_run_S1_cpu finished (exit 0)            # failed: raw reviews missing on the pod
+15:18 amazon_05_run_S1_cpu finished (exit 0), restarted after the raw upload
+15:46 amazon_01_run_E1_bert4rec finished (exit 0)
+16:28 amazon_01_run_E1_cpu finished (exit 0)
+16:30 amazon_02_run_E2_bert4rec finished (exit 0)
+16:43 amazon_03_run_E4_bert4rec finished (exit 0)       # failed at E4b: torch after xgboost (runlog import)
+17:12 amazon_04_run_E6_cpu finished (exit 0)
+17:21 amazon_02_run_E2_cpu finished (exit 0)
+17:29 amazon_01_run_E1_twotower finished (exit 0)
+17:41 amazon_03_run_E4_bert4rec finished (exit 0), rerun after the runlog fix (E4b, 15 cells)
+17:44 amazon_03_run_E4_cpu finished (exit 0)            # failed at E4b: xgboost after torch (runlog import)
+17:47 amazon_04_run_E6_bert4rec finished (exit 0)
+18:02 amazon_03_run_E4_xgboost finished (exit 0), E4b for xgboost_strict after the runlog fix
+18:36 amazon_02_run_E2_twotower finished (exit 0)
+19:26 amazon_06_run_E7_bert4rec finished (exit 0)
+19:38 amazon_03_run_E4_twotower finished (exit 0)
+20:14 amazon_06_run_E7_cpu finished (exit 0)
+22:19 amazon_04_run_E6_twotower finished (exit 0)
+# amazon_06_run_E7_twotower was at E7 47 of 60 cells at the last copy (23:28); the pod ended at about 03:30 on 2026-10-24.
+# Its E7 (13 cells) and E7b (40) were computed on dne-v4-rest, see logs/run_rest.log.

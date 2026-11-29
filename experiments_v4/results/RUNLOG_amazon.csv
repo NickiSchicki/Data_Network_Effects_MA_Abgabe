@@ -1,0 +1,21 @@
+started_utc,minutes,machine,notebook,experiment,models,cells_computed,commit,python,numpy,pandas,scipy,sklearn,xgboost,torch
+2026-10-23 14:47,30.1,d7629f744582,notebooks/amazon/05_run_S1_3core.ipynb,S1,all,140,f454d72,3.12.3,2.1.2,3.0.5,1.18.1,1.9.1,3.4.1,2.8.0+cu128 cpu
+2026-10-23 14:39,66.2,d7629f744582,notebooks/amazon/01_run_E1.ipynb,E1,bert4rec,110,f454d72,3.12.3,2.1.2,3.0.5,1.18.1,1.9.1,3.4.1,2.8.0+cu128 cuda (NVIDIA RTX PRO 6000 Blackwell Server Edition)
+2026-10-23 14:40,108.1,d7629f744582,notebooks/amazon/01_run_E1.ipynb,E1,all,770,f454d72,3.12.3,2.1.2,3.0.5,1.18.1,1.9.1,3.4.1,2.8.0+cu128 cpu
+2026-10-23 15:48,42.2,d7629f744582,notebooks/amazon/02_run_E2.ipynb,E2,bert4rec,60,f454d72,3.12.3,2.1.2,3.0.5,1.18.1,1.9.1,3.4.1,2.8.0+cu128 cuda (NVIDIA RTX PRO 6000 Blackwell Server Edition)
+2026-10-23 16:30,12.8,d7629f744582,notebooks/amazon/03_run_E4.ipynb,E4,bert4rec,30,f454d72,3.12.3,2.1.2,3.0.5,1.18.1,1.9.1,3.4.1,2.8.0+cu128 cuda (NVIDIA RTX PRO 6000 Blackwell Server Edition)
+2026-10-23 14:41,150.4,d7629f744582,notebooks/amazon/04_run_E6.ipynb,E6,all,396,f454d72,3.12.3,2.1.2,3.0.5,1.18.1,1.9.1,3.4.1,2.8.0+cu128 cpu
+2026-10-23 16:28,53.1,d7629f744582,notebooks/amazon/02_run_E2.ipynb,E2,all,420,f454d72,3.12.3,2.1.2,3.0.5,1.18.1,1.9.1,3.4.1,2.8.0+cu128 cpu
+2026-10-23 14:39,170.1,d7629f744582,notebooks/amazon/01_run_E1.ipynb,E1,twotower_v2,110,f454d72,3.12.3,2.1.2,3.0.5,1.18.1,1.9.1,3.4.1,2.8.0+cu128 cuda (NVIDIA RTX PRO 6000 Blackwell Server Edition)
+2026-10-23 17:21,15.6,d7629f744582,notebooks/amazon/03_run_E4.ipynb,E4,all,210,f454d72,3.12.3,2.1.2,3.0.5,1.18.1,1.9.1,3.4.1,2.8.0+cu128 cpu
+2026-10-23 17:34,7.1,d7629f744582,notebooks/amazon/03_run_E4.ipynb,E4b,bert4rec,15,c447904,3.12.3,2.1.2,3.0.5,1.18.1,1.9.1,3.4.1,2.8.0+cu128 cuda (NVIDIA RTX PRO 6000 Blackwell Server Edition)
+2026-10-23 16:45,62.3,d7629f744582,notebooks/amazon/04_run_E6.ipynb,E6,bert4rec,66,f454d72,3.12.3,2.1.2,3.0.5,1.18.1,1.9.1,3.4.1,2.8.0+cu128 cuda (NVIDIA RTX PRO 6000 Blackwell Server Edition)
+2026-10-23 17:55,6.5,d7629f744582,notebooks/amazon/03_run_E4.ipynb,E4b,xgboost_strict,15,c447904,3.12.3,2.1.2,3.0.5,1.18.1,1.9.1,3.4.1,2.8.0+cu128
+2026-10-23 17:30,66.4,d7629f744582,notebooks/amazon/02_run_E2.ipynb,E2,twotower_v2,60,f454d72,3.12.3,2.1.2,3.0.5,1.18.1,1.9.1,3.4.1,2.8.0+cu128 cuda (NVIDIA RTX PRO 6000 Blackwell Server Edition)
+2026-10-23 17:48,68.4,d7629f744582,notebooks/amazon/06_run_E7.ipynb,E7,bert4rec,60,c447904,3.12.3,2.1.2,3.0.5,1.18.1,1.9.1,3.4.1,2.8.0+cu128 cuda (NVIDIA RTX PRO 6000 Blackwell Server Edition)
+2026-10-23 18:37,39.9,d7629f744582,notebooks/amazon/03_run_E4.ipynb,E4,twotower_v2,30,c447904,3.12.3,2.1.2,3.0.5,1.18.1,1.9.1,3.4.1,2.8.0+cu128 cuda (NVIDIA RTX PRO 6000 Blackwell Server Edition)
+2026-10-23 18:57,28.4,d7629f744582,notebooks/amazon/06_run_E7.ipynb,E7b,bert4rec,40,c447904,3.12.3,2.1.2,3.0.5,1.18.1,1.9.1,3.4.1,2.8.0+cu128 cuda (NVIDIA RTX PRO 6000 Blackwell Server Edition)
+2026-10-23 17:45,102.5,d7629f744582,notebooks/amazon/06_run_E7.ipynb,E7,all,420,c447904,3.12.3,2.1.2,3.0.5,1.18.1,1.9.1,3.4.1,2.8.0+cu128
+2026-10-23 19:17,21.0,d7629f744582,notebooks/amazon/03_run_E4.ipynb,E4b,twotower_v2,15,c447904,3.12.3,2.1.2,3.0.5,1.18.1,1.9.1,3.4.1,2.8.0+cu128 cuda (NVIDIA RTX PRO 6000 Blackwell Server Edition)
+2026-10-23 19:28,45.5,d7629f744582,notebooks/amazon/06_run_E7.ipynb,E7b,all,280,c447904,3.12.3,2.1.2,3.0.5,1.18.1,1.9.1,3.4.1,2.8.0+cu128
+2026-10-23 19:41,158.3,d7629f744582,notebooks/amazon/04_run_E6.ipynb,E6,twotower_v2,66,c447904,3.12.3,2.1.2,3.0.5,1.18.1,1.9.1,3.4.1,2.8.0+cu128 cuda (NVIDIA RTX PRO 6000 Blackwell Server Edition)

@@ -1,0 +1,316 @@
+model,block,term,estimate,se,se_user,se_grouped,note,df,t,p,stars
+popularity,regression,E1: slope,0.03166658512929017,0.0010703254220475252,0.000982241762881567,0.0005119233486632866,,99.0,29.585941319334648,5.872799815364554e-51,***
+popularity,regression,E1: R2 of the cell means,0.9747913406319465,,,,,,,,
+popularity,regression,E1: R2 of the single users (with their levels),0.40255792869456786,,,,,,,,
+popularity,regression,E1: R2 within users,0.07149135251628613,,,,,,,,
+popularity,regression,E1: cells,110.0,,,,,,,,
+popularity,regression,E1: users,3000.0,,,,,,,,
+popularity,regression,E2a: slope,0.004158008249437099,0.0014390321275166435,0.0015580648120527931,0.0017877280476151383,,19.0,2.889447823943047,0.009393903183323284,**
+popularity,regression,E2a: R2 of the cell means,0.4875681737881017,,,,,,,,
+popularity,regression,E2a: R2 of the single users (with their levels),0.19552910484176667,,,,,,,,
+popularity,regression,E2a: R2 within users,0.00026473682543692867,,,,,,,,
+popularity,regression,E2a: cells,30.0,,,,,,,,
+popularity,regression,E2a: users,3000.0,,,,,,,,
+popularity,regression,E2b: slope,0.005972742458872379,0.0022868644835626877,0.002290864553213733,0.003328990013797231,,9.0,2.61176055765556,0.02818925145331736,*
+popularity,regression,E2b: R2 of the cell means,0.7255177598700879,,,,,,,,
+popularity,regression,E2b: R2 of the single users (with their levels),0.5733455092346345,,,,,,,,
+popularity,regression,E2b: R2 within users,0.0008334301944987743,,,,,,,,
+popularity,regression,E2b: cells,20.0,,,,,,,,
+popularity,regression,E2b: users,3000.0,,,,,,,,
+popularity,regression,E4: slope,-0.10840548565038707,0.004497910446061258,0.0024320338715033097,0.0068022533095700504,,19.0,-24.10129924781314,1.0465614667837685e-15,***
+popularity,regression,E4: R2 of the cell means,0.9304374692618441,,,,,,,,
+popularity,regression,E4: R2 of the single users (with their levels),0.3263945457032117,,,,,,,,
+popularity,regression,E4: R2 within users,0.1108862344661351,,,,,,,,
+popularity,regression,E4: cells,30.0,,,,,,,,
+popularity,regression,E4: users,3000.0,,,,,,,,
+popularity,regression,E7 15863: slope,-6.505213034913027e-19,2.74550961100523e-17,3.748736795569402e-12,9.81555326455702e-16,,19.0,-0.02369400933377623,,
+popularity,regression,E7 15863: R2 of the cell means,1.0,,,,,,,,
+popularity,regression,E7 15863: R2 of the single users (with their levels),0.775114503151448,,,,,,,,
+popularity,regression,E7 15863: R2 within users,0.00040467947994848874,,,,,,,,
+popularity,regression,E7 15863: cells,25.0,,,,,,,,
+popularity,regression,E7 15863: users,3000.0,,,,,,,,
+popularity,regression,E7 47588: slope,-2.588532686809142e-18,4.0136197540473647e-17,0.0,2.4500399653599228e-15,,19.0,-0.0644937200191634,,
+popularity,regression,E7 47588: R2 of the cell means,1.0,,,,,,,,
+popularity,regression,E7 47588: R2 of the single users (with their levels),0.9495623449164463,,,,,,,,
+popularity,regression,E7 47588: R2 within users,0.0007970880974056405,,,,,,,,
+popularity,regression,E7 47588: cells,25.0,,,,,,,,
+popularity,regression,E7 47588: users,3000.0,,,,,,,,
+popularity,H1,per doubling of the volume along the growth path,0.021949604200328973,0.0007418930485738756,0.0006808381085695884,0.0003548382257887629,,99.0,29.585941319334648,5.872799815364554e-51,***
+popularity,H2,"per doubling of users at the small volume (13,300 interactions)",0.002882111694842319,0.000997461061923341,0.0010799682316040547,0.0012391586558123688,,19.0,2.8894478239430472,0.009393903183323284,**
+popularity,H2,"per doubling of users at the large volume (66,500 interactions)",0.0041399895955780645,0.0015851336691041524,0.001587906306104818,0.002307480042175764,,9.0,2.61176055765556,0.02818925145331736,*
+popularity,H4,per window of two years older data,-0.10840548565038707,0.004497910446061258,0.0024320338715033097,0.0068022533095700504,,19.0,-24.10129924781314,1.0465614667837685e-15,***
+popularity,H5,"per doubling of the volume, low_history users",0.02332143176116244,0.0012031799900295748,0.0011697021557990118,0.0004156314600389339,1000 users,99.0,19.383161251367873,1.7929323913995855e-35,***
+popularity,H5,"per doubling of the volume, warm users",0.022036260030728783,0.0012071191008545127,0.0011741493778892737,0.0003858531240190845,1000 users,99.0,18.25524922530796,1.8753989458855365e-33,***
+popularity,H5,low_history - warm,0.0012851717304336553,0.0016399996066247223,0.0016573562969013705,,"disjoint users, same cells",99.0,0.7836414870114895,0.4351213165203289,
+popularity,H6,"per doubling of the volume with foreign data, 20 % base (15,863 users)",-4.509070074091769e-19,1.9030422460685073e-17,2.598426340510255e-12,6.803623070963665e-16,,19.0,-0.023694009333776227,,
+popularity,H6,"per doubling of the volume with foreign data, 60 % base (47,588 users)",-1.7942341336490164e-18,2.782029216357632e-17,0.0,1.6982382942484166e-15,,19.0,-0.0644937200191634,,
+itemknn_svd,regression,E1: slope,0.04840080726266314,0.0013825571471648191,0.0008415378906527977,0.0010370400144131754,,99.0,35.00817840471741,1.4479043280363495e-57,***
+itemknn_svd,regression,E1: R2 of the cell means,0.9565426267679269,,,,,,,,
+itemknn_svd,regression,E1: R2 of the single users (with their levels),0.26933503646196644,,,,,,,,
+itemknn_svd,regression,E1: R2 within users,0.12959300313107402,,,,,,,,
+itemknn_svd,regression,E1: cells,110.0,,,,,,,,
+itemknn_svd,regression,E1: users,3000.0,,,,,,,,
+itemknn_svd,regression,E2a: slope,-0.014091941890752387,0.001347546599838932,0.0018019929959507174,0.001439337876738359,,19.0,-10.457480203235088,2.548128731705273e-09,***
+itemknn_svd,regression,E2a: R2 of the cell means,0.8420216781726222,,,,,,,,
+itemknn_svd,regression,E2a: R2 of the single users (with their levels),0.06146575992888459,,,,,,,,
+itemknn_svd,regression,E2a: R2 within users,0.0008247946440536058,,,,,,,,
+itemknn_svd,regression,E2a: cells,30.0,,,,,,,,
+itemknn_svd,regression,E2a: users,3000.0,,,,,,,,
+itemknn_svd,regression,E2b: slope,-0.07544626646526537,0.003799380122130533,0.0033606057050520294,0.005118555897327554,,9.0,-19.857519921686137,9.670406371240686e-09,***
+itemknn_svd,regression,E2b: R2 of the cell means,0.9618287938044329,,,,,,,,
+itemknn_svd,regression,E2b: R2 of the single users (with their levels),0.22781547329717355,,,,,,,,
+itemknn_svd,regression,E2b: R2 within users,0.010570560959113351,,,,,,,,
+itemknn_svd,regression,E2b: cells,20.0,,,,,,,,
+itemknn_svd,regression,E2b: users,3000.0,,,,,,,,
+itemknn_svd,regression,E4: slope,-0.021681840704015548,0.001341886318643761,0.0015572337639570605,0.0011246225737897016,,19.0,-16.15773288897475,1.4781035120481273e-12,***
+itemknn_svd,regression,E4: R2 of the cell means,0.9523795016746899,,,,,,,,
+itemknn_svd,regression,E4: R2 of the single users (with their levels),0.06956251745970576,,,,,,,,
+itemknn_svd,regression,E4: R2 within users,0.004182347628143734,,,,,,,,
+itemknn_svd,regression,E4: cells,30.0,,,,,,,,
+itemknn_svd,regression,E4: users,3000.0,,,,,,,,
+itemknn_svd,regression,E7 15863: slope,0.00832032724011548,0.006784517247129523,0.004265459075691075,0.009968849564646743,,19.0,1.2263698266277894,0.23504168169349923,
+itemknn_svd,regression,E7 15863: R2 of the cell means,0.5186703041757734,,,,,,,,
+itemknn_svd,regression,E7 15863: R2 of the single users (with their levels),0.44732679384832386,,,,,,,,
+itemknn_svd,regression,E7 15863: R2 within users,0.0009009516165940923,,,,,,,,
+itemknn_svd,regression,E7 15863: cells,25.0,,,,,,,,
+itemknn_svd,regression,E7 15863: users,3000.0,,,,,,,,
+itemknn_svd,regression,E7 47588: slope,0.020432853478376246,0.010191934466864661,0.0030578177074536417,0.013843635994409935,,19.0,2.0048062067908874,0.05944424261600378,
+itemknn_svd,regression,E7 47588: R2 of the cell means,0.171852569802886,,,,,,,,
+itemknn_svd,regression,E7 47588: R2 of the single users (with their levels),0.7302441393567801,,,,,,,,
+itemknn_svd,regression,E7 47588: R2 within users,0.0008018226917573257,,,,,,,,
+itemknn_svd,regression,E7 47588: cells,25.0,,,,,,,,
+itemknn_svd,regression,E7 47588: users,3000.0,,,,,,,,
+itemknn_svd,H1,per doubling of the volume along the growth path,0.03354888309094028,0.0009583155885202957,0.0005833096162403503,0.0007188213621183376,,99.0,35.00817840471742,1.4479043280363234e-57,***
+itemknn_svd,H2,"per doubling of users at the small volume (13,300 interactions)",-0.009767789790189602,0.0009340481263514966,0.0012490463645320087,0.0009976729911343315,,19.0,-10.457480203235088,2.548128731705273e-09,***
+itemknn_svd,H2,"per doubling of users at the large volume (66,500 interactions)",-0.052295366884173036,0.0026335296195302794,0.0023293943694304813,0.0035479125887710747,,9.0,-19.857519921686137,9.670406371240686e-09,***
+itemknn_svd,H4,per window of two years older data,-0.021681840704015548,0.001341886318643761,0.0015572337639570605,0.0011246225737897016,,19.0,-16.15773288897475,1.4781035120481273e-12,***
+itemknn_svd,H5,"per doubling of the volume, low_history users",0.03605731032781284,0.0013391769991389399,0.000976611272626063,0.0008830333457799277,1000 users,99.0,26.924977318903228,2.3821631992949452e-47,***
+itemknn_svd,H5,"per doubling of the volume, warm users",0.03236524102447888,0.001224899699851063,0.0010497157069002893,0.0006455318571166119,1000 users,99.0,26.422768352718357,1.2262549357231486e-46,***
+itemknn_svd,H5,low_history - warm,0.00369206930333396,0.001466187857462097,0.0014337617107223477,,"disjoint users, same cells",99.0,2.5181420542690622,0.013400623195703776,*
+itemknn_svd,H6,"per doubling of the volume with foreign data, 20 % base (15,863 users)",0.005767211367822156,0.00470266900130815,0.002956590932109099,0.006909879969161128,,19.0,1.2263698266277894,0.23504168169349923,
+itemknn_svd,H6,"per doubling of the volume with foreign data, 60 % base (47,588 users)",0.014162974779330966,0.007064510640158969,0.0021195177225877674,0.00959567725822342,,19.0,2.0048062067908874,0.05944424261600378,
+linden,regression,E1: slope,0.023449431597474035,0.0009120611810351267,0.000779110473873725,0.0005084836683699445,,99.0,25.7103712832735,1.3052764375871892e-45,***
+linden,regression,E1: R2 of the cell means,0.9555439145595429,,,,,,,,
+linden,regression,E1: R2 of the single users (with their levels),0.16099696377407258,,,,,,,,
+linden,regression,E1: R2 within users,0.027568573186050438,,,,,,,,
+linden,regression,E1: cells,110.0,,,,,,,,
+linden,regression,E1: users,3000.0,,,,,,,,
+linden,regression,E2a: slope,-0.010051276616007737,0.0017007755890521942,0.001770406495000417,0.0019995677958636474,,19.0,-5.909819426329548,1.0879198268630674e-05,***
+linden,regression,E2a: R2 of the cell means,0.6408098088609369,,,,,,,,
+linden,regression,E2a: R2 of the single users (with their levels),0.06082398848117021,,,,,,,,
+linden,regression,E2a: R2 within users,0.0005331096546353775,,,,,,,,
+linden,regression,E2a: cells,30.0,,,,,,,,
+linden,regression,E2a: users,3000.0,,,,,,,,
+linden,regression,E2b: slope,-0.02566114996968257,0.0026284896536038953,0.0035841357535248437,0.003214421806781629,,9.0,-9.762697728141646,4.368455960052807e-06,***
+linden,regression,E2b: R2 of the cell means,0.8905592432330552,,,,,,,,
+linden,regression,E2b: R2 of the single users (with their levels),0.17386707731317563,,,,,,,,
+linden,regression,E2b: R2 within users,0.0011631425765235015,,,,,,,,
+linden,regression,E2b: cells,20.0,,,,,,,,
+linden,regression,E2b: users,3000.0,,,,,,,,
+linden,regression,E4: slope,-0.018145868541396323,0.0015714262664354335,0.0016666243977133102,0.0016206094306505396,,19.0,-11.547387827847471,4.945868873880063e-10,***
+linden,regression,E4: R2 of the cell means,0.873793322864519,,,,,,,,
+linden,regression,E4: R2 of the single users (with their levels),0.08045878508255777,,,,,,,,
+linden,regression,E4: R2 within users,0.002751633858743774,,,,,,,,
+linden,regression,E4: cells,30.0,,,,,,,,
+linden,regression,E4: users,3000.0,,,,,,,,
+linden,regression,E7 15863: slope,-3.577867169202165e-18,5.723158408310811e-17,5.037288002840438e-12,1.817792017194718e-15,,19.0,-0.06251560613815285,,
+linden,regression,E7 15863: R2 of the cell means,1.0,,,,,,,,
+linden,regression,E7 15863: R2 of the single users (with their levels),0.3709073897204377,,,,,,,,
+linden,regression,E7 15863: R2 within users,0.0004454032289182841,,,,,,,,
+linden,regression,E7 15863: cells,25.0,,,,,,,,
+linden,regression,E7 15863: users,3000.0,,,,,,,,
+linden,regression,E7 47588: slope,-1.4772254600114998e-18,2.5880062198425947e-17,0.0,1.2217908605207842e-15,,19.0,-0.05707967193762564,,
+linden,regression,E7 47588: R2 of the cell means,1.0,,,,,,,,
+linden,regression,E7 47588: R2 of the single users (with their levels),0.5265598381808456,,,,,,,,
+linden,regression,E7 47588: R2 within users,0.0001022284833760434,,,,,,,,
+linden,regression,E7 47588: cells,25.0,,,,,,,,
+linden,regression,E7 47588: users,3000.0,,,,,,,,
+linden,H1,per doubling of the volume along the growth path,0.016253907397522423,0.0006321926361326719,0.0005400382283102954,0.00035245402109140524,,99.0,25.710371283273503,1.3052764375871756e-45,***
+linden,H2,"per doubling of users at the small volume (13,300 interactions)",-0.006967014047413871,0.0011788878043167085,0.001227152270454554,0.0013859947800413514,,19.0,-5.909819426329548,1.0879198268630674e-05,***
+linden,H2,"per doubling of users at the large volume (66,500 interactions)",-0.0177869537514114,0.0018219301925265273,0.0024843335922998403,0.0022280674125010917,,9.0,-9.762697728141646,4.368455960052807e-06,***
+linden,H4,per window of two years older data,-0.018145868541396323,0.0015714262664354335,0.0016666243977133102,0.0016206094306505396,,19.0,-11.547387827847471,4.945868873880063e-10,***
+linden,H5,"per doubling of the volume, low_history users",0.013467612816437748,0.0008894619912889681,0.0008509955523227065,0.00043718884069539706,1000 users,99.0,15.141302212274514,1.6231149451969782e-27,***
+linden,H5,"per doubling of the volume, warm users",0.02203412845183616,0.0011090852496318784,0.0010357248341671974,0.00044832711708154194,1000 users,99.0,19.866938505538332,2.560215902739383e-36,***
+linden,H5,low_history - warm,-0.00856651563539841,0.0013368874154093583,0.0013404922089231615,,"disjoint users, same cells",99.0,-6.40780632434581,5.023969345977749e-09,***
+linden,H6,"per doubling of the volume with foreign data, 20 % base (15,863 users)",-2.479988540750473e-18,3.966991114618583e-17,3.4915819768372876e-12,1.2599974115628942e-15,,19.0,-0.06251560613815285,,
+linden,H6,"per doubling of the volume with foreign data, 60 % base (47,588 users)",-1.0239346626583394e-18,1.7938692145554965e-17,0.0,8.46880890203891e-16,,19.0,-0.05707967193762565,,
+svd,regression,E1: slope,0.03026714848568872,0.0010970990046348745,0.0008839616192509105,0.0006844519544211369,,99.0,27.588347412421477,2.833790780839861e-48,***
+svd,regression,E1: R2 of the cell means,0.951840164806856,,,,,,,,
+svd,regression,E1: R2 of the single users (with their levels),0.21026638259414943,,,,,,,,
+svd,regression,E1: R2 within users,0.04848493155971789,,,,,,,,
+svd,regression,E1: cells,110.0,,,,,,,,
+svd,regression,E1: users,3000.0,,,,,,,,
+svd,regression,E2a: slope,-0.012654537903154975,0.001922532975641427,0.0017950091133120097,0.0021602056304259975,,19.0,-6.582221508545496,2.6666124508882352e-06,***
+svd,regression,E2a: R2 of the cell means,0.6548574517854797,,,,,,,,
+svd,regression,E2a: R2 of the single users (with their levels),0.06477401206353295,,,,,,,,
+svd,regression,E2a: R2 within users,0.0006540399909094052,,,,,,,,
+svd,regression,E2a: cells,30.0,,,,,,,,
+svd,regression,E2a: users,3000.0,,,,,,,,
+svd,regression,E2b: slope,-0.0329639162098285,0.002230565162217658,0.0036851713304364704,0.0024640413235929833,,9.0,-14.77827985848005,1.2837753926810028e-07,***
+svd,regression,E2b: R2 of the cell means,0.9556085744177787,,,,,,,,
+svd,regression,E2b: R2 of the single users (with their levels),0.19716336736505558,,,,,,,,
+svd,regression,E2b: R2 within users,0.001704911887552063,,,,,,,,
+svd,regression,E2b: cells,20.0,,,,,,,,
+svd,regression,E2b: users,3000.0,,,,,,,,
+svd,regression,E4: slope,-0.03043512302851156,0.0024065667962105456,0.00201506161546048,0.0025667984572531255,,19.0,-12.646697808860175,1.0623384823893444e-10,***
+svd,regression,E4: R2 of the cell means,0.882017587718303,,,,,,,,
+svd,regression,E4: R2 of the single users (with their levels),0.08046905174780361,,,,,,,,
+svd,regression,E4: R2 within users,0.005829808315496066,,,,,,,,
+svd,regression,E4: cells,30.0,,,,,,,,
+svd,regression,E4: users,3000.0,,,,,,,,
+svd,regression,E7 15863: slope,0.02384319584572148,0.004762152486395725,0.006123875406730217,0.007350939120419579,,19.0,5.006810662580736,7.830005658733613e-05,***
+svd,regression,E7 15863: R2 of the cell means,0.5514667967933375,,,,,,,,
+svd,regression,E7 15863: R2 of the single users (with their levels),0.39777033296939046,,,,,,,,
+svd,regression,E7 15863: R2 within users,0.00042552884749458286,,,,,,,,
+svd,regression,E7 15863: cells,25.0,,,,,,,,
+svd,regression,E7 15863: users,3000.0,,,,,,,,
+svd,regression,E7 47588: slope,0.00040575745972834,0.0072444401914181535,0.00521010583622416,0.007186373261236715,,19.0,0.05600949818165452,0.9559190427688649,
+svd,regression,E7 47588: R2 of the cell means,0.08731406512669915,,,,,,,,
+svd,regression,E7 47588: R2 of the single users (with their levels),0.6203397732296537,,,,,,,,
+svd,regression,E7 47588: R2 within users,5.1977279632686724e-05,,,,,,,,
+svd,regression,E7 47588: cells,25.0,,,,,,,,
+svd,regression,E7 47588: users,3000.0,,,,,,,,
+svd,H1,per doubling of the volume along the growth path,0.020979588636444352,0.0007604510818577856,0.0006127155041069724,0.00047442594243575525,,99.0,27.588347412421477,2.833790780839861e-48,***
+svd,H2,"per doubling of users at the small volume (13,300 interactions)",-0.008771457268860833,0.001332598311599377,0.001244205505971627,0.0014973404421594993,,19.0,-6.582221508545496,2.6666124508882352e-06,***
+svd,H2,"per doubling of users at the large volume (66,500 interactions)",-0.0228488455810569,0.0015461099532464067,0.002554366117572382,0.0017079432962316722,,9.0,-14.778279858480047,1.283775392681005e-07,***
+svd,H4,per window of two years older data,-0.03043512302851156,0.0024065667962105456,0.00201506161546048,0.0025667984572531255,,19.0,-12.646697808860175,1.0623384823893444e-10,***
+svd,H5,"per doubling of the volume, low_history users",0.02253215053709431,0.0012045842442403038,0.0010921741133920377,0.0006080160516241276,1000 users,99.0,18.705333931463368,2.8771352547152394e-34,***
+svd,H5,"per doubling of the volume, warm users",0.02131101874819284,0.0011122478547224211,0.0010410572947672325,0.00045543572893878717,1000 users,99.0,19.160314544739073,4.4374264102837467e-35,***
+svd,H5,low_history - warm,0.0012211317889014707,0.0015007771119785536,0.001508855389012397,,"disjoint users, same cells",99.0,0.813666319372094,0.41778882266798173,
+svd,H6,"per doubling of the volume with foreign data, 20 % base (15,863 users)",0.016526843976000443,0.0033008725693417303,0.004244746972275438,0.005095282725786635,,19.0,5.006810662580736,7.830005658733613e-05,***
+svd,H6,"per doubling of the volume with foreign data, 60 % base (47,588 users)",0.0002812496392018644,0.005021463293416644,0.0036113701707976924,0.004981214364477608,,19.0,0.056009498181654516,0.9559190427688649,
+xgboost_strict,regression,E1: slope,0.037847372348030296,0.001293858258615099,0.000952867499850733,0.0008358191969514779,,99.0,29.251559895394426,1.613891583742899e-50,***
+xgboost_strict,regression,E1: R2 of the cell means,0.9539842675667096,,,,,,,,
+xgboost_strict,regression,E1: R2 of the single users (with their levels),0.3420242005216756,,,,,,,,
+xgboost_strict,regression,E1: R2 within users,0.08929279694088466,,,,,,,,
+xgboost_strict,regression,E1: cells,110.0,,,,,,,,
+xgboost_strict,regression,E1: users,3000.0,,,,,,,,
+xgboost_strict,regression,E2a: slope,-0.004454703091427476,0.0017473808788641151,0.0018915634193873232,0.001837495029533863,,19.0,-2.5493600996270804,0.01958561275951441,*
+xgboost_strict,regression,E2a: R2 of the cell means,0.500588129996125,,,,,,,,
+xgboost_strict,regression,E2a: R2 of the single users (with their levels),0.13732731537831622,,,,,,,,
+xgboost_strict,regression,E2a: R2 within users,0.0002775694289177677,,,,,,,,
+xgboost_strict,regression,E2a: cells,30.0,,,,,,,,
+xgboost_strict,regression,E2a: users,3000.0,,,,,,,,
+xgboost_strict,regression,E2b: slope,0.00227971032873638,0.0036700417718574267,0.00328005969334809,0.0044504706188628375,,9.0,0.6211674063814829,0.5498961320322914,
+xgboost_strict,regression,E2b: R2 of the cell means,0.5157568552051632,,,,,,,,
+xgboost_strict,regression,E2b: R2 of the single users (with their levels),0.46248408084114034,,,,,,,,
+xgboost_strict,regression,E2b: R2 within users,0.0004740486959980972,,,,,,,,
+xgboost_strict,regression,E2b: cells,20.0,,,,,,,,
+xgboost_strict,regression,E2b: users,3000.0,,,,,,,,
+xgboost_strict,regression,E4: slope,-0.05523412669877765,0.003002272947945186,0.002543010277182526,0.002944952768841968,,19.0,-18.397436760898422,1.4454070532002507e-13,***
+xgboost_strict,regression,E4: R2 of the cell means,0.9496379547955166,,,,,,,,
+xgboost_strict,regression,E4: R2 of the single users (with their levels),0.20287179622947837,,,,,,,,
+xgboost_strict,regression,E4: R2 within users,0.026421237054471414,,,,,,,,
+xgboost_strict,regression,E4: cells,30.0,,,,,,,,
+xgboost_strict,regression,E4: users,3000.0,,,,,,,,
+xgboost_strict,regression,E7 15863: slope,0.015229896726544873,0.004577247513527582,0.0025955697618586975,0.007369999743567192,,19.0,3.327304604248402,0.0035405980424679513,**
+xgboost_strict,regression,E7 15863: R2 of the cell means,0.4483594387198533,,,,,,,,
+xgboost_strict,regression,E7 15863: R2 of the single users (with their levels),0.6835165540378707,,,,,,,,
+xgboost_strict,regression,E7 15863: R2 within users,0.0005810978151957746,,,,,,,,
+xgboost_strict,regression,E7 15863: cells,25.0,,,,,,,,
+xgboost_strict,regression,E7 15863: users,3000.0,,,,,,,,
+xgboost_strict,regression,E7 47588: slope,-0.001260649779787691,0.0021055307329359433,0.002612414209820009,0.004231412748666116,,19.0,-0.5987325476032573,0.5564229415332514,
+xgboost_strict,regression,E7 47588: R2 of the cell means,0.593249721159179,,,,,,,,
+xgboost_strict,regression,E7 47588: R2 of the single users (with their levels),0.8381605375368406,,,,,,,,
+xgboost_strict,regression,E7 47588: R2 within users,0.0007024154559405194,,,,,,,,
+xgboost_strict,regression,E7 47588: cells,25.0,,,,,,,,
+xgboost_strict,regression,E7 47588: users,3000.0,,,,,,,,
+xgboost_strict,H1,per doubling of the volume along the growth path,0.026233799434639635,0.0008968342040032563,0.0006604774209687397,0.0005793457198247946,,99.0,29.251559895394426,1.613891583742899e-50,***
+xgboost_strict,H2,"per doubling of users at the small volume (13,300 interactions)",-0.003087764888054627,0.0012111921295490206,0.0013111318509986525,0.0012736544990143105,,19.0,-2.5493600996270804,0.01958561275951441,*
+xgboost_strict,H2,"per doubling of users at the large volume (66,500 interactions)",0.0015801747868570079,0.0025438791067002014,0.0022735641285125474,0.0030848311616296508,,9.0,0.6211674063814829,0.5498961320322914,
+xgboost_strict,H4,per window of two years older data,-0.05523412669877765,0.003002272947945186,0.002543010277182526,0.002944952768841968,,19.0,-18.397436760898422,1.4454070532002507e-13,***
+xgboost_strict,H5,"per doubling of the volume, low_history users",0.0274432602024646,0.0013751013822414896,0.001138525758103214,0.0007865569085366587,1000 users,99.0,19.957263193009524,1.7857767231886446e-36,***
+xgboost_strict,H5,"per doubling of the volume, warm users",0.02518206057161595,0.0012416060033909604,0.0011791697527165318,0.0004318679025309978,1000 users,99.0,20.281845048140084,4.93354014123078e-37,***
+xgboost_strict,H5,low_history - warm,0.002261199630848651,0.0016769876843065361,0.0016391101877500684,,"disjoint users, same cells",99.0,1.3483698491105476,0.18061622679869227,
+xgboost_strict,H6,"per doubling of the volume with foreign data, 20 % base (15,863 users)",0.010556559976223718,0.0031727062087266635,0.0017991118623790047,0.005108494542981118,,19.0,3.327304604248402,0.0035405980424679513,**
+xgboost_strict,H6,"per doubling of the volume with foreign data, 60 % base (47,588 users)",-0.0008738158405333539,0.0014594426911168643,0.0018107875439914765,0.002932991816523326,,19.0,-0.5987325476032573,0.5564229415332514,
+twotower_v2,regression,E1: slope,0.05470170254955373,0.001518707752332964,0.0008305690649774335,0.0013640030186179686,,99.0,36.01858386876848,1.0606463558380992e-58,***
+twotower_v2,regression,E1: R2 of the cell means,0.9420918747923561,,,,,,,,
+twotower_v2,regression,E1: R2 of the single users (with their levels),0.33360967867839886,,,,,,,,
+twotower_v2,regression,E1: R2 within users,0.18345777674400776,,,,,,,,
+twotower_v2,regression,E1: cells,110.0,,,,,,,,
+twotower_v2,regression,E1: users,3000.0,,,,,,,,
+twotower_v2,regression,E2a: slope,-0.007869115725938217,0.002634387389202357,0.0017561069121533846,0.003901382996067832,,19.0,-2.9870761446063696,0.007575323820286134,**
+twotower_v2,regression,E2a: R2 of the cell means,0.32817036533717525,,,,,,,,
+twotower_v2,regression,E2a: R2 of the single users (with their levels),0.059459676394530536,,,,,,,,
+twotower_v2,regression,E2a: R2 within users,0.0005703198044939572,,,,,,,,
+twotower_v2,regression,E2a: cells,30.0,,,,,,,,
+twotower_v2,regression,E2a: users,3000.0,,,,,,,,
+twotower_v2,regression,E2b: slope,-0.023102720773999278,0.0033865151705987796,0.0026639028034662403,0.004717129880911098,,9.0,-6.821974687895587,7.71224642345245e-05,***
+twotower_v2,regression,E2b: R2 of the cell means,0.8127948020553268,,,,,,,,
+twotower_v2,regression,E2b: R2 of the single users (with their levels),0.4306479816506974,,,,,,,,
+twotower_v2,regression,E2b: R2 within users,0.0023437340045323607,,,,,,,,
+twotower_v2,regression,E2b: cells,20.0,,,,,,,,
+twotower_v2,regression,E2b: users,3000.0,,,,,,,,
+twotower_v2,regression,E4: slope,-0.0023731053247238744,0.0020643946334928903,0.0018823013877787697,0.001631944558253044,,19.0,-1.1495405414364286,0.26459812884455064,
+twotower_v2,regression,E4: R2 of the cell means,0.3760516468546238,,,,,,,,
+twotower_v2,regression,E4: R2 of the single users (with their levels),0.09520423088122121,,,,,,,,
+twotower_v2,regression,E4: R2 within users,0.00024839308957980144,,,,,,,,
+twotower_v2,regression,E4: cells,30.0,,,,,,,,
+twotower_v2,regression,E4: users,3000.0,,,,,,,,
+twotower_v2,regression,E7 15863: slope,-0.0415512693379121,0.01818159310500691,0.004987659102002038,0.01658020395160391,,19.0,-2.285348104422685,0.03395584571423099,*
+twotower_v2,regression,E7 15863: R2 of the cell means,0.2869427438546429,,,,,,,,
+twotower_v2,regression,E7 15863: R2 of the single users (with their levels),0.6156967654108914,,,,,,,,
+twotower_v2,regression,E7 15863: R2 within users,0.0016252070399098706,,,,,,,,
+twotower_v2,regression,E7 15863: cells,25.0,,,,,,,,
+twotower_v2,regression,E7 15863: users,3000.0,,,,,,,,
+twotower_v2,regression,E7 47588: slope,-0.02683264056071467,0.013460717601214449,0.004453669673394746,0.01527030555710795,,19.0,-1.9934034243682361,0.06077524423395497,
+twotower_v2,regression,E7 47588: R2 of the cell means,0.22789563849710404,,,,,,,,
+twotower_v2,regression,E7 47588: R2 of the single users (with their levels),0.816104913533275,,,,,,,,
+twotower_v2,regression,E7 47588: R2 within users,0.002502200192321169,,,,,,,,
+twotower_v2,regression,E7 47588: cells,25.0,,,,,,,,
+twotower_v2,regression,E7 47588: users,3000.0,,,,,,,,
+twotower_v2,H1,per doubling of the volume along the growth path,0.037916330894051935,0.0010526879966241255,0.000575706605649418,0.0009454548466302995,,99.0,36.01858386876848,1.0606463558380992e-58,***
+twotower_v2,H2,"per doubling of users at the small volume (13,300 interactions)",-0.005454455378934002,0.0018260181913282891,0.00121724055492095,0.00270423262400893,,19.0,-2.9870761446063696,0.007575323820286134,**
+twotower_v2,H2,"per doubling of users at the large volume (66,500 interactions)",-0.016013585767761275,0.002347353442424026,0.0018464767175083584,0.003269665277288598,,9.0,-6.821974687895586,7.71224642345246e-05,***
+twotower_v2,H4,per window of two years older data,-0.0023731053247238744,0.0020643946334928903,0.0018823013877787697,0.001631944558253044,,19.0,-1.1495405414364286,0.26459812884455064,
+twotower_v2,H5,"per doubling of the volume, low_history users",0.04045400914266073,0.001332570099458967,0.000941528697444172,0.0010316322327197788,1000 users,99.0,30.35788448133824,5.892357331196608e-52,***
+twotower_v2,H5,"per doubling of the volume, warm users",0.03561951193842648,0.001317141631151367,0.001033525495174141,0.0009031140111123184,1000 users,99.0,27.043038573832046,1.6261127940370953e-47,***
+twotower_v2,H5,low_history - warm,0.004834497204234246,0.0013966497228063606,0.0013980884225562676,,"disjoint users, same cells",99.0,3.46149583914286,0.0007944764584315331,***
+twotower_v2,H6,"per doubling of the volume with foreign data, 20 % base (15,863 users)",-0.02880114519026068,0.01260251999882368,0.003457181844146861,0.011492521622163113,,19.0,-2.2853481044226855,0.033955845714231,*
+twotower_v2,H6,"per doubling of the volume with foreign data, 60 % base (47,588 users)",-0.018598969151637803,0.009330258453595424,0.0030870485772589,0.01058456924319824,,19.0,-1.9934034243682361,0.06077524423395497,
+bert4rec,regression,E1: slope,0.031167909382426962,0.0010789486151618084,0.0009366372674299485,0.0006072113000904767,,99.0,28.88729726739837,4.905676898669345e-50,***
+bert4rec,regression,E1: R2 of the cell means,0.963815155692471,,,,,,,,
+bert4rec,regression,E1: R2 of the single users (with their levels),0.3692682467718321,,,,,,,,
+bert4rec,regression,E1: R2 within users,0.06638790732465871,,,,,,,,
+bert4rec,regression,E1: cells,110.0,,,,,,,,
+bert4rec,regression,E1: users,3000.0,,,,,,,,
+bert4rec,regression,E2a: slope,0.0034512510438047942,0.001024897418776997,0.0015834398144456874,0.0012970643066074622,,19.0,3.367411197037796,0.0032341493836904453,**
+bert4rec,regression,E2a: R2 of the cell means,0.6556277755380899,,,,,,,,
+bert4rec,regression,E2a: R2 of the single users (with their levels),0.1665589481395786,,,,,,,,
+bert4rec,regression,E2a: R2 within users,0.00026945411898215976,,,,,,,,
+bert4rec,regression,E2a: cells,30.0,,,,,,,,
+bert4rec,regression,E2a: users,3000.0,,,,,,,,
+bert4rec,regression,E2b: slope,-0.0016143624002819832,0.0035177505043517154,0.002290252671765551,0.005213363354673183,,9.0,-0.45891895922831893,0.6571741895662389,
+bert4rec,regression,E2b: R2 of the cell means,0.5711593343576513,,,,,,,,
+bert4rec,regression,E2b: R2 of the single users (with their levels),0.5356469271685191,,,,,,,,
+bert4rec,regression,E2b: R2 within users,0.000944088553504252,,,,,,,,
+bert4rec,regression,E2b: cells,20.0,,,,,,,,
+bert4rec,regression,E2b: users,3000.0,,,,,,,,
+bert4rec,regression,E4: slope,-0.08967770189018748,0.003909806180216336,0.0023120502985467858,0.005595947360486569,,19.0,-22.936610603348495,2.6033770153747037e-15,***
+bert4rec,regression,E4: R2 of the cell means,0.9312700784542884,,,,,,,,
+bert4rec,regression,E4: R2 of the single users (with their levels),0.26787344990903805,,,,,,,,
+bert4rec,regression,E4: R2 within users,0.07085125610032728,,,,,,,,
+bert4rec,regression,E4: cells,30.0,,,,,,,,
+bert4rec,regression,E4: users,3000.0,,,,,,,,
+bert4rec,regression,E7 15863: slope,0.02205469621744938,0.028178718491327814,0.002759931585319686,0.05117176163047695,,19.0,0.7826720801457617,0.4434659416586481,
+bert4rec,regression,E7 15863: R2 of the cell means,0.13589316408238672,,,,,,,,
+bert4rec,regression,E7 15863: R2 of the single users (with their levels),0.6818872264241556,,,,,,,,
+bert4rec,regression,E7 15863: R2 within users,0.005768994046958076,,,,,,,,
+bert4rec,regression,E7 15863: cells,25.0,,,,,,,,
+bert4rec,regression,E7 15863: users,3000.0,,,,,,,,
+bert4rec,regression,E7 47588: slope,0.031119296960071378,0.008528913718878737,0.002612812620912582,0.011278875930427793,,19.0,3.6486823510934183,0.0017082527162829441,**
+bert4rec,regression,E7 47588: R2 of the cell means,0.3533454166622678,,,,,,,,
+bert4rec,regression,E7 47588: R2 of the single users (with their levels),0.8696339139352831,,,,,,,,
+bert4rec,regression,E7 47588: R2 within users,0.002370481688419357,,,,,,,,
+bert4rec,regression,E7 47588: cells,25.0,,,,,,,,
+bert4rec,regression,E7 47588: users,3000.0,,,,,,,,
+bert4rec,H1,per doubling of the volume along the growth path,0.021603948512377114,0.0007478701905684649,0.0006492274811264403,0.0004208868006618528,,99.0,28.88729726739837,4.905676898669345e-50,***
+bert4rec,H2,"per doubling of users at the small volume (13,300 interactions)",0.0023922249304178613,0.000710404756188441,0.001097556842969391,0.0008990564671299029,,19.0,3.3674111970377956,0.0032341493836904453,**
+bert4rec,H2,"per doubling of users at the large volume (66,500 interactions)",-0.0011189907461574425,0.002438318844004717,0.0015874821822041737,0.0036136281105262546,,9.0,-0.458918959228319,0.6571741895662387,
+bert4rec,H4,per window of two years older data,-0.08967770189018748,0.003909806180216336,0.0023120502985467858,0.005595947360486569,,19.0,-22.936610603348495,2.6033770153747037e-15,***
+bert4rec,H5,"per doubling of the volume, low_history users",0.02281230846941948,0.0011638239584440301,0.001116300379436817,0.00046356743288816625,1000 users,99.0,19.601167602631506,7.432095394578412e-36,***
+bert4rec,H5,"per doubling of the volume, warm users",0.021809111046991774,0.0011724443718956472,0.001119350528377012,0.0004615823060736009,1000 users,99.0,18.60140367404389,4.42563369361216e-34,***
+bert4rec,H5,low_history - warm,0.001003197422427705,0.001566528638458748,0.001580845388552808,,"disjoint users, same cells",99.0,0.6403952010827682,0.5233951693829095,
+bert4rec,H6,"per doubling of the volume with foreign data, 20 % base (15,863 users)",0.015287150501231127,0.01953199927405627,0.0019130387969026805,0.03546956229845069,,19.0,0.7826720801457617,0.4434659416586481,
+bert4rec,H6,"per doubling of the volume with foreign data, 60 % base (47,588 users)",0.021570252948881152,0.005911792497479834,0.0018110637015169974,0.007817921051061454,,19.0,3.6486823510934183,0.0017082527162829441,**
