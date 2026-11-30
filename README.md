@@ -79,11 +79,24 @@ data/stackexchange/cooking.stackexchange.com/Comments.xml
 (2024), <https://amazon-reviews-2023.github.io/>, loaded from the dataset
 [`McAuley-Lab/Amazon-Reviews-2023`](https://huggingface.co/datasets/McAuley-Lab/Amazon-Reviews-2023)
 on Hugging Face. The three review files and the product descriptions were
-written with the library `datasets` 3.2.0 as follows:
+written with the library `datasets` 3.2.0. Only this step needs it, so it is
+not in `experiments_v4/requirements.txt`, and it goes into an environment of
+its own, because it installs an older `fsspec` than the experiments use:
+
+```bash
+python3.12 -m venv ~/venvs/amazon_download
+~/venvs/amazon_download/bin/pip install datasets==3.2.0 pandas
+```
+
+The following runs with `~/venvs/amazon_download/bin/python` from the top
+folder of the clone:
 
 ```python
+import os
 import pandas as pd
 from datasets import load_dataset
+
+os.makedirs("data/meta", exist_ok=True)
 
 for domain in ["Video_Games", "Toys_and_Games", "Movies_and_TV"]:
     ds = load_dataset("McAuley-Lab/Amazon-Reviews-2023", f"raw_review_{domain}",
